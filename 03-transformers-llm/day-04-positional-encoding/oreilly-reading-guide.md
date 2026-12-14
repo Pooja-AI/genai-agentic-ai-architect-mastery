@@ -1,0 +1,4 @@
+# O’Reilly reading guide
+Spend 25 minutes on Sebastian Raschka, *Build a Large Language Model (From Scratch)*: token and position embeddings, GPT input construction. Supplement with *Hands-On Large Language Models* (Alammar and Grootendorst), *Natural Language Processing with Transformers* (Tunstall, von Werra, Wolf), and *AI Engineering* (Chip Huyen): transformer internals and context trade-offs. Search by title at https://learning.oreilly.com/; chapter numbers and subscription availability not verified.
+
+Research: [Original Transformer](https://arxiv.org/abs/1706.03762), [RoFormer](https://arxiv.org/abs/2104.09864), [ALiBi](https://arxiv.org/abs/2108.12409), [Position interpolation](https://arxiv.org/abs/2306.15595), [YaRN](https://arxiv.org/abs/2309.00071), [Lost in the Middle](https://arxiv.org/abs/2307.03172).
