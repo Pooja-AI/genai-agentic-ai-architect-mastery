@@ -1,4 +1,26 @@
 # Cheat sheet
+# Day 01 — Revision Cheat Sheet
+
+## NLP Evolution and Transformer Fundamentals
+
+| Concept | Key takeaway |
+|---|---|
+| Tokenization | Converts text into token units and IDs |
+| Embedding | Learned numerical representation |
+| TF-IDF | Statistical term importance |
+| Word2Vec | Static word embeddings |
+| RNN | Sequential hidden-state processing |
+| BPTT | Backpropagation through sequence steps |
+| Vanishing gradient | Training signal becomes very small |
+| Exploding gradient | Training signal becomes excessively large |
+| LSTM | Gated cell-state architecture |
+| GRU | Simplified gated recurrent architecture |
+| Attention | Context-dependent weighted information aggregation |
+| Transformer | Attention-based sequence architecture |
+| Training | Parallel computation across token positions |
+| Autoregressive inference | Sequential token generation |
+| Standard self-attention | Quadratic sequence-length computation |
+
 
 - **Why Transformers?** Direct attention interactions and parallel training overcome key recurrent bottlenecks.
 - **Static vs contextual embeddings?** Static lookup is fixed per token; contextual states depend on input.
