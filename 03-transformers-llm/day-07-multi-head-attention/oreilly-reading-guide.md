@@ -1,0 +1,3 @@
+# O’Reilly reading guide
+Primary: Sebastian Raschka, Build a Large Language Model (From Scratch), Chapter 3, multi-head and causal attention. Also Hands-On Large Language Models (Alammar/Grootendorst), Natural Language Processing with Transformers (Tunstall/von Werra/Wolf), AI Engineering (Chip Huyen), topics: attention internals and inference serving. Subscription availability unverified. Record pages, three takeaways and one question.
+Research: [Transformer](https://arxiv.org/abs/1706.03762), [MQA](https://arxiv.org/abs/1911.02150), [GQA](https://arxiv.org/abs/2305.13245), [FlashAttention](https://arxiv.org/abs/2205.14135), [PyTorch SDPA](https://docs.pytorch.org/docs/stable/generated/torch.nn.functional.scaled_dot_product_attention.html).
