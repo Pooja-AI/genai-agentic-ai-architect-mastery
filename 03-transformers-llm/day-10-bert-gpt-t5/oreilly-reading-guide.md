@@ -1,0 +1,4 @@
+# O’Reilly reading guide
+Primary: Natural Language Processing with Transformers (Tunstall, von Werra, Wolf), Transformer Anatomy and model families. Build a Large Language Model (From Scratch), Sebastian Raschka, chapters 4–5. Hands-On Large Language Models (Alammar, Grootendorst), representation and generation. AI Engineering (Chip Huyen), model selection. Generative Deep Learning (David Foster), language generation. Deep Learning (Goodfellow et al.), sequence learning. Search by title at https://learning.oreilly.com/; availability and edition sections unverified.
+Research: BERT https://arxiv.org/abs/1810.04805 ; T5 https://arxiv.org/abs/1910.10683 ; BART https://arxiv.org/abs/1910.13461 ; FLAN https://arxiv.org/abs/2210.11416 ; GPT3 https://arxiv.org/abs/2005.14165 ; RoBERTa https://arxiv.org/abs/1907.11692 ; Sentence-BERT https://arxiv.org/abs/1908.10084 ; Llama2 https://arxiv.org/abs/2307.09288 .
+Record pages, three takeaways and one question.

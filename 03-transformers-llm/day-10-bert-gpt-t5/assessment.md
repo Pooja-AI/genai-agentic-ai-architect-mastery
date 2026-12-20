@@ -1,0 +1,18 @@
+# Assessment — 100 marks; target 85
+1. (5 marks) Compare BERT, GPT2, Llama and T5 for an enterprise agent.
+2. (5 marks) Explain BERT embeddings and special tokens.
+3. (5 marks) Explain MLM and NSP.
+4. (5 marks) Calculate BERT Base parameters.
+5. (5 marks) Explain causal training vs decoding.
+6. (5 marks) Calculate GPT2 tied and untied parameters.
+7. (5 marks) Explain GQA and SwiGLU.
+8. (5 marks) Calculate modern 8B parameters.
+9. (5 marks) Explain T5 span corruption.
+10. (5 marks) Compare BART and FLAN-T5.
+11. (10 marks) Calculate T5 Small parameters.
+12. (10 marks) Explain output tensor shapes.
+13. (10 marks) Design retrieval and reranking.
+14. (10 marks) Estimate raw FP16 and INT4 memory and runtime overhead.
+15. (10 marks) Design evaluation and authorization for a financial operations agent.
+
+Score: pending.
