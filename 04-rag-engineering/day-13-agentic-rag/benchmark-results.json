@@ -1,0 +1,245 @@
+{
+  "limits": {
+    "calls": 3,
+    "context_words": 90,
+    "k": 3
+  },
+  "summary": [
+    {
+      "mode": "fixed",
+      "n": 12,
+      "complete": 0.6666666666666666,
+      "coverage": 0.8333333333333334,
+      "calls": 1.0,
+      "words": 31.5,
+      "abstentions": 4
+    },
+    {
+      "mode": "agentic",
+      "n": 12,
+      "complete": 1.0,
+      "coverage": 1.0,
+      "calls": 1.3333333333333333,
+      "words": 41.25,
+      "abstentions": 0
+    }
+  ],
+  "details": [
+    {
+      "mode": "fixed",
+      "query": "How do I inspect a Maven dependency tree?",
+      "status": "answered",
+      "calls": 1,
+      "words": 31,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "fixed",
+      "query": "Which parent POM dependencyManagement version property should be changed?",
+      "status": "answered",
+      "calls": 1,
+      "words": 28,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "fixed",
+      "query": "Explain Maven clean verify build tests.",
+      "status": "answered",
+      "calls": 1,
+      "words": 31,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "fixed",
+      "query": "How should diagnostic stack traces and failure logs be handled?",
+      "status": "answered",
+      "calls": 1,
+      "words": 33,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "fixed",
+      "query": "What is the pull request reviewer approval policy?",
+      "status": "answered",
+      "calls": 1,
+      "words": 29,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "fixed",
+      "query": "How to verify a scanner advisory?",
+      "status": "abstain",
+      "calls": 1,
+      "words": 31,
+      "coverage": 0.5,
+      "complete": false
+    },
+    {
+      "mode": "fixed",
+      "query": "What is an isolated sandbox container?",
+      "status": "answered",
+      "calls": 1,
+      "words": 25,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "fixed",
+      "query": "What are audit evidence provenance requirements?",
+      "status": "answered",
+      "calls": 1,
+      "words": 24,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "fixed",
+      "query": "Maven dependency tree and central managed version",
+      "status": "answered",
+      "calls": 1,
+      "words": 59,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "fixed",
+      "query": "Maven clean verify and pull request reviewer approval",
+      "status": "abstain",
+      "calls": 1,
+      "words": 29,
+      "coverage": 0.5,
+      "complete": false
+    },
+    {
+      "mode": "fixed",
+      "query": "Diagnostic stack trace failure logs and audit provenance",
+      "status": "abstain",
+      "calls": 1,
+      "words": 33,
+      "coverage": 0.5,
+      "complete": false
+    },
+    {
+      "mode": "fixed",
+      "query": "Scanner advisory and isolated sandbox container",
+      "status": "abstain",
+      "calls": 1,
+      "words": 25,
+      "coverage": 0.5,
+      "complete": false
+    },
+    {
+      "mode": "agentic",
+      "query": "How do I inspect a Maven dependency tree?",
+      "status": "answered",
+      "calls": 1,
+      "words": 31,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "agentic",
+      "query": "Which parent POM dependencyManagement version property should be changed?",
+      "status": "answered",
+      "calls": 1,
+      "words": 28,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "agentic",
+      "query": "Explain Maven clean verify build tests.",
+      "status": "answered",
+      "calls": 1,
+      "words": 31,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "agentic",
+      "query": "How should diagnostic stack traces and failure logs be handled?",
+      "status": "answered",
+      "calls": 1,
+      "words": 33,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "agentic",
+      "query": "What is the pull request reviewer approval policy?",
+      "status": "answered",
+      "calls": 1,
+      "words": 29,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "agentic",
+      "query": "How to verify a scanner advisory?",
+      "status": "answered",
+      "calls": 2,
+      "words": 62,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "agentic",
+      "query": "What is an isolated sandbox container?",
+      "status": "answered",
+      "calls": 1,
+      "words": 25,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "agentic",
+      "query": "What are audit evidence provenance requirements?",
+      "status": "answered",
+      "calls": 1,
+      "words": 24,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "agentic",
+      "query": "Maven dependency tree and central managed version",
+      "status": "answered",
+      "calls": 1,
+      "words": 59,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "agentic",
+      "query": "Maven clean verify and pull request reviewer approval",
+      "status": "answered",
+      "calls": 2,
+      "words": 60,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "agentic",
+      "query": "Diagnostic stack trace failure logs and audit provenance",
+      "status": "answered",
+      "calls": 2,
+      "words": 57,
+      "coverage": 1.0,
+      "complete": true
+    },
+    {
+      "mode": "agentic",
+      "query": "Scanner advisory and isolated sandbox container",
+      "status": "answered",
+      "calls": 2,
+      "words": 56,
+      "coverage": 1.0,
+      "complete": true
+    }
+  ]
+}

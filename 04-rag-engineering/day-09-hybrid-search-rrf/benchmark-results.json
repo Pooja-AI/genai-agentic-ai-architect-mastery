@@ -1,0 +1,1227 @@
+{
+  "depth": 5,
+  "rank_constant": 60,
+  "summary": [
+    {
+      "method": "BM25",
+      "slice": "all",
+      "n": 15,
+      "recall1": 0.6,
+      "recall3": 0.7666666666666667,
+      "mrr3": 0.7666666666666667,
+      "ndcg3": 0.7111326213503202
+    },
+    {
+      "method": "BM25",
+      "slice": "identifier",
+      "n": 4,
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "method": "BM25",
+      "slice": "semantic",
+      "n": 5,
+      "recall1": 0.4,
+      "recall3": 0.4,
+      "mrr3": 0.4,
+      "ndcg3": 0.4
+    },
+    {
+      "method": "BM25",
+      "slice": "mixed",
+      "n": 6,
+      "recall1": 0.5,
+      "recall3": 0.9166666666666666,
+      "mrr3": 0.9166666666666666,
+      "ndcg3": 0.7778315533758007
+    },
+    {
+      "method": "Toy dense",
+      "slice": "all",
+      "n": 15,
+      "recall1": 0.6666666666666666,
+      "recall3": 0.9333333333333333,
+      "mrr3": 0.8555555555555556,
+      "ndcg3": 0.8753953169047638
+    },
+    {
+      "method": "Toy dense",
+      "slice": "identifier",
+      "n": 4,
+      "recall1": 0.25,
+      "recall3": 0.75,
+      "mrr3": 0.4583333333333333,
+      "ndcg3": 0.5327324383928643
+    },
+    {
+      "method": "Toy dense",
+      "slice": "semantic",
+      "n": 5,
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "method": "Toy dense",
+      "slice": "mixed",
+      "n": 6,
+      "recall1": 0.6666666666666666,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "method": "RRF",
+      "slice": "all",
+      "n": 15,
+      "recall1": 0.7333333333333333,
+      "recall3": 1.0,
+      "mrr3": 0.9333333333333333,
+      "ndcg3": 0.9164730646049258
+    },
+    {
+      "method": "RRF",
+      "slice": "identifier",
+      "n": 4,
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 0.75,
+      "ndcg3": 0.8154648767857287
+    },
+    {
+      "method": "RRF",
+      "slice": "semantic",
+      "n": 5,
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "method": "RRF",
+      "slice": "mixed",
+      "n": 6,
+      "recall1": 0.6666666666666666,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 0.9142060769884955
+    },
+    {
+      "method": "Weighted min-max",
+      "slice": "all",
+      "n": 15,
+      "recall1": 0.8666666666666667,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 0.9840432009538106
+    },
+    {
+      "method": "Weighted min-max",
+      "slice": "identifier",
+      "n": 4,
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "method": "Weighted min-max",
+      "slice": "semantic",
+      "n": 5,
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "method": "Weighted min-max",
+      "slice": "mixed",
+      "n": 6,
+      "recall1": 0.6666666666666666,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 0.9601080023845266
+    },
+    {
+      "method": "Exact-routed RRF",
+      "slice": "all",
+      "n": 15,
+      "recall1": 0.7333333333333333,
+      "recall3": 1.0,
+      "mrr3": 0.9333333333333333,
+      "ndcg3": 0.9164730646049258
+    },
+    {
+      "method": "Exact-routed RRF",
+      "slice": "identifier",
+      "n": 4,
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 0.75,
+      "ndcg3": 0.8154648767857287
+    },
+    {
+      "method": "Exact-routed RRF",
+      "slice": "semantic",
+      "n": 5,
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "method": "Exact-routed RRF",
+      "slice": "mixed",
+      "n": 6,
+      "recall1": 0.6666666666666666,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 0.9142060769884955
+    }
+  ],
+  "detail": [
+    {
+      "query": "spring-security-core",
+      "slice": "identifier",
+      "method": "BM25",
+      "results": [
+        "core",
+        "config",
+        "web",
+        "advisory"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "spring-security-core",
+      "slice": "identifier",
+      "method": "Toy dense",
+      "results": [
+        "config",
+        "core",
+        "jackson",
+        "web",
+        "advisory"
+      ],
+      "recall1": 0.0,
+      "recall3": 1.0,
+      "mrr3": 0.5,
+      "ndcg3": 0.6309297535714574
+    },
+    {
+      "query": "spring-security-core",
+      "slice": "identifier",
+      "method": "RRF",
+      "results": [
+        "config",
+        "core",
+        "web",
+        "advisory",
+        "jackson"
+      ],
+      "recall1": 0.0,
+      "recall3": 1.0,
+      "mrr3": 0.5,
+      "ndcg3": 0.6309297535714574
+    },
+    {
+      "query": "spring-security-core",
+      "slice": "identifier",
+      "method": "Weighted min-max",
+      "results": [
+        "core",
+        "config",
+        "web",
+        "jackson",
+        "advisory"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "spring-security-core",
+      "slice": "identifier",
+      "method": "Exact-routed RRF",
+      "results": [
+        "config",
+        "core",
+        "web",
+        "advisory",
+        "jackson"
+      ],
+      "recall1": 0.0,
+      "recall3": 1.0,
+      "mrr3": 0.5,
+      "ndcg3": 0.6309297535714574
+    },
+    {
+      "query": "spring-security-web",
+      "slice": "identifier",
+      "method": "BM25",
+      "results": [
+        "web",
+        "config",
+        "core",
+        "advisory"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "spring-security-web",
+      "slice": "identifier",
+      "method": "Toy dense",
+      "results": [
+        "config",
+        "core",
+        "jackson",
+        "web",
+        "advisory"
+      ],
+      "recall1": 0.0,
+      "recall3": 0.0,
+      "mrr3": 0.0,
+      "ndcg3": 0.0
+    },
+    {
+      "query": "spring-security-web",
+      "slice": "identifier",
+      "method": "RRF",
+      "results": [
+        "config",
+        "web",
+        "core",
+        "advisory",
+        "jackson"
+      ],
+      "recall1": 0.0,
+      "recall3": 1.0,
+      "mrr3": 0.5,
+      "ndcg3": 0.6309297535714574
+    },
+    {
+      "query": "spring-security-web",
+      "slice": "identifier",
+      "method": "Weighted min-max",
+      "results": [
+        "web",
+        "config",
+        "core",
+        "jackson",
+        "advisory"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "spring-security-web",
+      "slice": "identifier",
+      "method": "Exact-routed RRF",
+      "results": [
+        "config",
+        "web",
+        "core",
+        "advisory",
+        "jackson"
+      ],
+      "recall1": 0.0,
+      "recall3": 1.0,
+      "mrr3": 0.5,
+      "ndcg3": 0.6309297535714574
+    },
+    {
+      "query": "org.springframework.security:spring-security-config",
+      "slice": "identifier",
+      "method": "BM25",
+      "results": [
+        "config",
+        "core",
+        "web",
+        "advisory"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "org.springframework.security:spring-security-config",
+      "slice": "identifier",
+      "method": "Toy dense",
+      "results": [
+        "config",
+        "core",
+        "jackson",
+        "web",
+        "advisory"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "org.springframework.security:spring-security-config",
+      "slice": "identifier",
+      "method": "RRF",
+      "results": [
+        "config",
+        "core",
+        "web",
+        "advisory",
+        "jackson"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "org.springframework.security:spring-security-config",
+      "slice": "identifier",
+      "method": "Weighted min-max",
+      "results": [
+        "config",
+        "core",
+        "web",
+        "jackson",
+        "advisory"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "org.springframework.security:spring-security-config",
+      "slice": "identifier",
+      "method": "Exact-routed RRF",
+      "results": [
+        "config"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "com.fasterxml.jackson.core:jackson-databind",
+      "slice": "identifier",
+      "method": "BM25",
+      "results": [
+        "jackson",
+        "core"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "com.fasterxml.jackson.core:jackson-databind",
+      "slice": "identifier",
+      "method": "Toy dense",
+      "results": [
+        "config",
+        "core",
+        "jackson",
+        "web",
+        "advisory"
+      ],
+      "recall1": 0.0,
+      "recall3": 1.0,
+      "mrr3": 0.3333333333333333,
+      "ndcg3": 0.5
+    },
+    {
+      "query": "com.fasterxml.jackson.core:jackson-databind",
+      "slice": "identifier",
+      "method": "RRF",
+      "results": [
+        "jackson",
+        "core",
+        "config",
+        "web",
+        "advisory"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "com.fasterxml.jackson.core:jackson-databind",
+      "slice": "identifier",
+      "method": "Weighted min-max",
+      "results": [
+        "jackson",
+        "config",
+        "core",
+        "web",
+        "advisory"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "com.fasterxml.jackson.core:jackson-databind",
+      "slice": "identifier",
+      "method": "Exact-routed RRF",
+      "results": [
+        "jackson"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "undo deployment",
+      "slice": "semantic",
+      "method": "BM25",
+      "results": [
+        "rollback"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "undo deployment",
+      "slice": "semantic",
+      "method": "Toy dense",
+      "results": [
+        "rollback"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "undo deployment",
+      "slice": "semantic",
+      "method": "RRF",
+      "results": [
+        "rollback"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "undo deployment",
+      "slice": "semantic",
+      "method": "Weighted min-max",
+      "results": [
+        "rollback"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "undo deployment",
+      "slice": "semantic",
+      "method": "Exact-routed RRF",
+      "results": [
+        "rollback"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "indirect upstream ancestry",
+      "slice": "semantic",
+      "method": "BM25",
+      "results": [],
+      "recall1": 0.0,
+      "recall3": 0.0,
+      "mrr3": 0.0,
+      "ndcg3": 0.0
+    },
+    {
+      "query": "indirect upstream ancestry",
+      "slice": "semantic",
+      "method": "Toy dense",
+      "results": [
+        "tree",
+        "lock"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "indirect upstream ancestry",
+      "slice": "semantic",
+      "method": "RRF",
+      "results": [
+        "tree",
+        "lock"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "indirect upstream ancestry",
+      "slice": "semantic",
+      "method": "Weighted min-max",
+      "results": [
+        "tree",
+        "lock"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "indirect upstream ancestry",
+      "slice": "semantic",
+      "method": "Exact-routed RRF",
+      "results": [
+        "tree",
+        "lock"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "endorsement before integration",
+      "slice": "semantic",
+      "method": "BM25",
+      "results": [
+        "pr"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "endorsement before integration",
+      "slice": "semantic",
+      "method": "Toy dense",
+      "results": [
+        "pr",
+        "audit"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "endorsement before integration",
+      "slice": "semantic",
+      "method": "RRF",
+      "results": [
+        "pr",
+        "audit"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "endorsement before integration",
+      "slice": "semantic",
+      "method": "Weighted min-max",
+      "results": [
+        "pr",
+        "audit"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "endorsement before integration",
+      "slice": "semantic",
+      "method": "Exact-routed RRF",
+      "results": [
+        "pr",
+        "audit"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "traceability accountability",
+      "slice": "semantic",
+      "method": "BM25",
+      "results": [],
+      "recall1": 0.0,
+      "recall3": 0.0,
+      "mrr3": 0.0,
+      "ndcg3": 0.0
+    },
+    {
+      "query": "traceability accountability",
+      "slice": "semantic",
+      "method": "Toy dense",
+      "results": [
+        "audit"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "traceability accountability",
+      "slice": "semantic",
+      "method": "RRF",
+      "results": [
+        "audit"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "traceability accountability",
+      "slice": "semantic",
+      "method": "Weighted min-max",
+      "results": [
+        "audit"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "traceability accountability",
+      "slice": "semantic",
+      "method": "Exact-routed RRF",
+      "results": [
+        "audit"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "containment segregated execution",
+      "slice": "semantic",
+      "method": "BM25",
+      "results": [],
+      "recall1": 0.0,
+      "recall3": 0.0,
+      "mrr3": 0.0,
+      "ndcg3": 0.0
+    },
+    {
+      "query": "containment segregated execution",
+      "slice": "semantic",
+      "method": "Toy dense",
+      "results": [
+        "sandbox"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "containment segregated execution",
+      "slice": "semantic",
+      "method": "RRF",
+      "results": [
+        "sandbox"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "containment segregated execution",
+      "slice": "semantic",
+      "method": "Weighted min-max",
+      "results": [
+        "sandbox"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "containment segregated execution",
+      "slice": "semantic",
+      "method": "Exact-routed RRF",
+      "results": [
+        "sandbox"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "central dependency version conflict",
+      "slice": "mixed",
+      "method": "BM25",
+      "results": [
+        "lock",
+        "tree"
+      ],
+      "recall1": 0.5,
+      "recall3": 0.5,
+      "mrr3": 1.0,
+      "ndcg3": 0.27541155237618664
+    },
+    {
+      "query": "central dependency version conflict",
+      "slice": "mixed",
+      "method": "Toy dense",
+      "results": [
+        "pom",
+        "lock",
+        "tree"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "central dependency version conflict",
+      "slice": "mixed",
+      "method": "RRF",
+      "results": [
+        "lock",
+        "tree",
+        "pom"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 0.6885288809404666
+    },
+    {
+      "query": "central dependency version conflict",
+      "slice": "mixed",
+      "method": "Weighted min-max",
+      "results": [
+        "lock",
+        "pom",
+        "tree"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 0.7967075809905066
+    },
+    {
+      "query": "central dependency version conflict",
+      "slice": "mixed",
+      "method": "Exact-routed RRF",
+      "results": [
+        "lock",
+        "tree",
+        "pom"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 0.6885288809404666
+    },
+    {
+      "query": "Maven build tests and isolated checks",
+      "slice": "mixed",
+      "method": "BM25",
+      "results": [
+        "sandbox",
+        "verify",
+        "log",
+        "tree",
+        "jdk"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 0.7967075809905066
+    },
+    {
+      "query": "Maven build tests and isolated checks",
+      "slice": "mixed",
+      "method": "Toy dense",
+      "results": [
+        "verify",
+        "sandbox",
+        "log"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "Maven build tests and isolated checks",
+      "slice": "mixed",
+      "method": "RRF",
+      "results": [
+        "sandbox",
+        "verify",
+        "log",
+        "tree",
+        "jdk"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 0.7967075809905066
+    },
+    {
+      "query": "Maven build tests and isolated checks",
+      "slice": "mixed",
+      "method": "Weighted min-max",
+      "results": [
+        "verify",
+        "sandbox",
+        "log",
+        "tree",
+        "jdk"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "Maven build tests and isolated checks",
+      "slice": "mixed",
+      "method": "Exact-routed RRF",
+      "results": [
+        "sandbox",
+        "verify",
+        "log",
+        "tree",
+        "jdk"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 0.7967075809905066
+    },
+    {
+      "query": "security vulnerability detect library",
+      "slice": "mixed",
+      "method": "BM25",
+      "results": [
+        "tree",
+        "advisory",
+        "config",
+        "core",
+        "web"
+      ],
+      "recall1": 0.0,
+      "recall3": 1.0,
+      "mrr3": 0.5,
+      "ndcg3": 0.6309297535714574
+    },
+    {
+      "query": "security vulnerability detect library",
+      "slice": "mixed",
+      "method": "Toy dense",
+      "results": [
+        "advisory",
+        "config",
+        "core",
+        "jackson",
+        "web"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "security vulnerability detect library",
+      "slice": "mixed",
+      "method": "RRF",
+      "results": [
+        "advisory",
+        "config",
+        "core",
+        "web",
+        "tree"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "security vulnerability detect library",
+      "slice": "mixed",
+      "method": "Weighted min-max",
+      "results": [
+        "advisory",
+        "tree",
+        "config",
+        "core",
+        "jackson"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "security vulnerability detect library",
+      "slice": "mixed",
+      "method": "Exact-routed RRF",
+      "results": [
+        "advisory",
+        "config",
+        "core",
+        "web",
+        "tree"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "Maven dependency tree",
+      "slice": "mixed",
+      "method": "BM25",
+      "results": [
+        "tree",
+        "verify",
+        "lock"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 0.9639404333166532
+    },
+    {
+      "query": "Maven dependency tree",
+      "slice": "mixed",
+      "method": "Toy dense",
+      "results": [
+        "tree",
+        "lock"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "Maven dependency tree",
+      "slice": "mixed",
+      "method": "RRF",
+      "results": [
+        "tree",
+        "lock",
+        "verify"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "Maven dependency tree",
+      "slice": "mixed",
+      "method": "Weighted min-max",
+      "results": [
+        "tree",
+        "verify",
+        "lock"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 0.9639404333166532
+    },
+    {
+      "query": "Maven dependency tree",
+      "slice": "mixed",
+      "method": "Exact-routed RRF",
+      "results": [
+        "tree",
+        "lock",
+        "verify"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "compiler Java build tests",
+      "slice": "mixed",
+      "method": "BM25",
+      "results": [
+        "jdk",
+        "verify",
+        "log",
+        "sandbox"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "compiler Java build tests",
+      "slice": "mixed",
+      "method": "Toy dense",
+      "results": [
+        "jdk",
+        "verify",
+        "sandbox",
+        "log"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "compiler Java build tests",
+      "slice": "mixed",
+      "method": "RRF",
+      "results": [
+        "jdk",
+        "verify",
+        "log",
+        "sandbox"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "compiler Java build tests",
+      "slice": "mixed",
+      "method": "Weighted min-max",
+      "results": [
+        "jdk",
+        "verify",
+        "sandbox",
+        "log"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "compiler Java build tests",
+      "slice": "mixed",
+      "method": "Exact-routed RRF",
+      "results": [
+        "jdk",
+        "verify",
+        "log",
+        "sandbox"
+      ],
+      "recall1": 0.5,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "failure troubleshooting exception",
+      "slice": "mixed",
+      "method": "BM25",
+      "results": [
+        "log"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "failure troubleshooting exception",
+      "slice": "mixed",
+      "method": "Toy dense",
+      "results": [
+        "log"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "failure troubleshooting exception",
+      "slice": "mixed",
+      "method": "RRF",
+      "results": [
+        "log"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "failure troubleshooting exception",
+      "slice": "mixed",
+      "method": "Weighted min-max",
+      "results": [
+        "log"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    },
+    {
+      "query": "failure troubleshooting exception",
+      "slice": "mixed",
+      "method": "Exact-routed RRF",
+      "results": [
+        "log"
+      ],
+      "recall1": 1.0,
+      "recall3": 1.0,
+      "mrr3": 1.0,
+      "ndcg3": 1.0
+    }
+  ]
+}

@@ -1,0 +1,595 @@
+{
+  "branch_depth": 5,
+  "candidate_k": 8,
+  "top_k": 3,
+  "summary": [
+    {
+      "method": "RRF",
+      "slice": "all",
+      "n": 15,
+      "candidates": 3.2666666666666666,
+      "candidate_recall": 1.0,
+      "hit1": 0.8666666666666667,
+      "precision": 0.4222222222222222,
+      "recall": 1.0,
+      "mrr": 0.9333333333333333,
+      "ndcg": 0.9164730646049258
+    },
+    {
+      "method": "RRF",
+      "slice": "identifier",
+      "n": 4,
+      "candidates": 5.0,
+      "candidate_recall": 1.0,
+      "hit1": 0.5,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 0.75,
+      "ndcg": 0.8154648767857287
+    },
+    {
+      "method": "RRF",
+      "slice": "semantic",
+      "n": 5,
+      "candidates": 1.4,
+      "candidate_recall": 1.0,
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "method": "RRF",
+      "slice": "mixed",
+      "n": 6,
+      "candidates": 3.6666666666666665,
+      "candidate_recall": 1.0,
+      "hit1": 1.0,
+      "precision": 0.5555555555555555,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 0.9142060769884955
+    },
+    {
+      "method": "Pair rerank",
+      "slice": "all",
+      "n": 15,
+      "candidates": 3.2666666666666666,
+      "candidate_recall": 1.0,
+      "hit1": 1.0,
+      "precision": 0.4222222222222222,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 0.9864471720660338
+    },
+    {
+      "method": "Pair rerank",
+      "slice": "identifier",
+      "n": 4,
+      "candidates": 5.0,
+      "candidate_recall": 1.0,
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "method": "Pair rerank",
+      "slice": "semantic",
+      "n": 5,
+      "candidates": 1.4,
+      "candidate_recall": 1.0,
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "method": "Pair rerank",
+      "slice": "mixed",
+      "n": 6,
+      "candidates": 3.6666666666666665,
+      "candidate_recall": 1.0,
+      "hit1": 1.0,
+      "precision": 0.5555555555555555,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 0.9661179301650845
+    }
+  ],
+  "detail": [
+    {
+      "query": "spring-security-core",
+      "slice": "identifier",
+      "method": "RRF",
+      "candidates": 5,
+      "candidate_recall": 1.0,
+      "ids": [
+        "config",
+        "core",
+        "web"
+      ],
+      "hit1": 0.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714574
+    },
+    {
+      "query": "spring-security-core",
+      "slice": "identifier",
+      "method": "Pair rerank",
+      "candidates": 5,
+      "candidate_recall": 1.0,
+      "ids": [
+        "core",
+        "advisory",
+        "config"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "spring-security-web",
+      "slice": "identifier",
+      "method": "RRF",
+      "candidates": 5,
+      "candidate_recall": 1.0,
+      "ids": [
+        "config",
+        "web",
+        "core"
+      ],
+      "hit1": 0.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714574
+    },
+    {
+      "query": "spring-security-web",
+      "slice": "identifier",
+      "method": "Pair rerank",
+      "candidates": 5,
+      "candidate_recall": 1.0,
+      "ids": [
+        "web",
+        "advisory",
+        "config"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "org.springframework.security:spring-security-config",
+      "slice": "identifier",
+      "method": "RRF",
+      "candidates": 5,
+      "candidate_recall": 1.0,
+      "ids": [
+        "config",
+        "core",
+        "web"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "org.springframework.security:spring-security-config",
+      "slice": "identifier",
+      "method": "Pair rerank",
+      "candidates": 5,
+      "candidate_recall": 1.0,
+      "ids": [
+        "config",
+        "advisory",
+        "core"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "com.fasterxml.jackson.core:jackson-databind",
+      "slice": "identifier",
+      "method": "RRF",
+      "candidates": 5,
+      "candidate_recall": 1.0,
+      "ids": [
+        "jackson",
+        "core",
+        "config"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "com.fasterxml.jackson.core:jackson-databind",
+      "slice": "identifier",
+      "method": "Pair rerank",
+      "candidates": 5,
+      "candidate_recall": 1.0,
+      "ids": [
+        "jackson",
+        "advisory",
+        "core"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "undo deployment",
+      "slice": "semantic",
+      "method": "RRF",
+      "candidates": 1,
+      "candidate_recall": 1.0,
+      "ids": [
+        "rollback"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "undo deployment",
+      "slice": "semantic",
+      "method": "Pair rerank",
+      "candidates": 1,
+      "candidate_recall": 1.0,
+      "ids": [
+        "rollback"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "indirect upstream ancestry",
+      "slice": "semantic",
+      "method": "RRF",
+      "candidates": 2,
+      "candidate_recall": 1.0,
+      "ids": [
+        "tree",
+        "lock"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "indirect upstream ancestry",
+      "slice": "semantic",
+      "method": "Pair rerank",
+      "candidates": 2,
+      "candidate_recall": 1.0,
+      "ids": [
+        "tree",
+        "lock"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "endorsement before integration",
+      "slice": "semantic",
+      "method": "RRF",
+      "candidates": 2,
+      "candidate_recall": 1.0,
+      "ids": [
+        "pr",
+        "audit"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "endorsement before integration",
+      "slice": "semantic",
+      "method": "Pair rerank",
+      "candidates": 2,
+      "candidate_recall": 1.0,
+      "ids": [
+        "pr",
+        "audit"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "traceability accountability",
+      "slice": "semantic",
+      "method": "RRF",
+      "candidates": 1,
+      "candidate_recall": 1.0,
+      "ids": [
+        "audit"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "traceability accountability",
+      "slice": "semantic",
+      "method": "Pair rerank",
+      "candidates": 1,
+      "candidate_recall": 1.0,
+      "ids": [
+        "audit"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "containment segregated execution",
+      "slice": "semantic",
+      "method": "RRF",
+      "candidates": 1,
+      "candidate_recall": 1.0,
+      "ids": [
+        "sandbox"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "containment segregated execution",
+      "slice": "semantic",
+      "method": "Pair rerank",
+      "candidates": 1,
+      "candidate_recall": 1.0,
+      "ids": [
+        "sandbox"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "central dependency version conflict",
+      "slice": "mixed",
+      "method": "RRF",
+      "candidates": 3,
+      "candidate_recall": 1.0,
+      "ids": [
+        "lock",
+        "tree",
+        "pom"
+      ],
+      "hit1": 1.0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 0.6885288809404666
+    },
+    {
+      "query": "central dependency version conflict",
+      "slice": "mixed",
+      "method": "Pair rerank",
+      "candidates": 3,
+      "candidate_recall": 1.0,
+      "ids": [
+        "pom",
+        "lock",
+        "tree"
+      ],
+      "hit1": 1.0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "Maven build tests and isolated checks",
+      "slice": "mixed",
+      "method": "RRF",
+      "candidates": 5,
+      "candidate_recall": 1.0,
+      "ids": [
+        "sandbox",
+        "verify",
+        "log"
+      ],
+      "hit1": 1.0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 0.7967075809905066
+    },
+    {
+      "query": "Maven build tests and isolated checks",
+      "slice": "mixed",
+      "method": "Pair rerank",
+      "candidates": 5,
+      "candidate_recall": 1.0,
+      "ids": [
+        "verify",
+        "sandbox",
+        "log"
+      ],
+      "hit1": 1.0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "security vulnerability detect library",
+      "slice": "mixed",
+      "method": "RRF",
+      "candidates": 6,
+      "candidate_recall": 1.0,
+      "ids": [
+        "advisory",
+        "config",
+        "core"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "security vulnerability detect library",
+      "slice": "mixed",
+      "method": "Pair rerank",
+      "candidates": 6,
+      "candidate_recall": 1.0,
+      "ids": [
+        "advisory",
+        "config",
+        "core"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "Maven dependency tree",
+      "slice": "mixed",
+      "method": "RRF",
+      "candidates": 3,
+      "candidate_recall": 1.0,
+      "ids": [
+        "tree",
+        "lock",
+        "verify"
+      ],
+      "hit1": 1.0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "Maven dependency tree",
+      "slice": "mixed",
+      "method": "Pair rerank",
+      "candidates": 3,
+      "candidate_recall": 1.0,
+      "ids": [
+        "tree",
+        "lock",
+        "verify"
+      ],
+      "hit1": 1.0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "compiler Java build tests",
+      "slice": "mixed",
+      "method": "RRF",
+      "candidates": 4,
+      "candidate_recall": 1.0,
+      "ids": [
+        "jdk",
+        "verify",
+        "log"
+      ],
+      "hit1": 1.0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "compiler Java build tests",
+      "slice": "mixed",
+      "method": "Pair rerank",
+      "candidates": 4,
+      "candidate_recall": 1.0,
+      "ids": [
+        "verify",
+        "jdk",
+        "sandbox"
+      ],
+      "hit1": 1.0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 0.7967075809905066
+    },
+    {
+      "query": "failure troubleshooting exception",
+      "slice": "mixed",
+      "method": "RRF",
+      "candidates": 1,
+      "candidate_recall": 1.0,
+      "ids": [
+        "log"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "failure troubleshooting exception",
+      "slice": "mixed",
+      "method": "Pair rerank",
+      "candidates": 1,
+      "candidate_recall": 1.0,
+      "ids": [
+        "log"
+      ],
+      "hit1": 1.0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Mathematical intuition
+## 1. Query transformation as representation
+Original q can be transformed by T(q,h) where h is authorized history, giving q'. Retrieve with f(q') or term features; transformation should preserve intent and required anchors. For dense retrieval compare cos(f(q'),g(d)). In a toy example original vector [1,0] and rewrite [.6,.8], relevant doc [0,1], cosine rises from 0 to .8; an incorrect rewrite could move away from relevant evidence.
+## 2. RRF over queries
+For M ranked lists, S(d)=sum_i 1/(c+rank_i(d)); absent contributes zero. Original [A,B,C], rewrite [B,D,A], c=60: A=.03226646, B=.03252247, C=.01587302, D=.01612903. Final B,A,D,C. Correlated duplicate lists inflate contributions. Deduplicate equivalent queries; weighted variants can preserve original query priority. Nested fusion (per-query hybrid then query-level RRF) is not mathematically equivalent to fusing every raw branch once.
+## 3. Recall and complete coverage
+Gold A,B for a compound question. Original [A,X,Y] gives recall=.5, Hit@1=1, complete evidence=0. Decomposed fused [A,B,X] gives recall=1, complete evidence=1, precision@3=2/3. MRR can be 1 in both cases because it measures only first relevant rank. For gold A/B both grade 2, original DCG=3, ideal=3+3/log2(3)=4.89279; nDCG≈.61315. Recall@K and all-facet coverage matter for synthesis.
+## 4. Union and cost
+M tasks, each hybrid retrieves L lexical and D dense candidates; raw union <= M(L+D), after per-query fusion cap Kq <= M*Kq. For 3 tasks, L=D=20, Kq=15, raw union <=120 and outer candidate count <=45. Six backend searches if all hybrid. If exact lookup plus two hybrid tasks, calls=1+2*2=5. Illustrative latency: 30ms planner + parallel task wall time max(20,50,70) + 5ms fusion + 60ms rerank =165ms before generation/network. Sequential =30+20+50+70+5+60=235ms. Not measured P95; actual tails, queues and correlation matter.
+## 5. Hypothetical document embeddings
+Generate pseudo-doc p=G(q). Embed e=f(p) (compatible encoder), retrieve max cos(e,g(d)). For two normalized hypothetical embeddings [1,0] and [0,1], average=[.5,.5], norm=sqrt(.5), normalize -> [.7071,.7071]. A relevant doc [1,0] now has cos .7071 rather than 1; averaging can dilute specificity. For multi-facet queries independent searches often preserve coverage better. Probes are synthetic, never evidence.
+## 6. Exercise
+Compute RRF for [A,B] and [B,C] at c=10. Answer: A=1/11=.09091, B=1/12+1/11=.17424, C=1/12=.08333. Gold A,C top2 [B,A] => recall=.5, MRR=.5, precision=.5, complete=0. Recalculate using c=60 and discuss why a per-facet reservation may be preferable.
