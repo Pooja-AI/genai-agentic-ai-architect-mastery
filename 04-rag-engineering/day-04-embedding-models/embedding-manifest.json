@@ -1,0 +1,137 @@
+{
+  "signature": "day04-v1:contrastive:739d1fd7abbc1560c641933445030b83a4ed2c9e1dc95652abb48a43e24bb775",
+  "dimension": 8,
+  "count": 16,
+  "metric": "cosine via normalized dot",
+  "dtype": "float64",
+  "rows": [
+    {
+      "chunk_id": "72037115f23ac1ccb8a5ada27b6d14672d12aca0e79a57c27a12a613d3c3cb33",
+      "source_revision": "892561b31f559f9b809ebe8535a908c89234b18591ed6aea01a7ebd4a5e63658",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "4134c9b7c52cdcdc0ef748a7a21a1d3ccef67d0c545bc95aa0ce47334c3c3713",
+      "source_revision": "fdb12d405806ba10446f92e0d31a0f5a5852b3fa909b7d3a872202bd3b319391",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "4ad5a7d6249f15b4d459d616cd6994566888be1d295dc012ae5b82d9be874c49",
+      "source_revision": "fdb12d405806ba10446f92e0d31a0f5a5852b3fa909b7d3a872202bd3b319391",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "b65e1c83c57aed9f571ea0cbc6ccdd069f9f4acf5c1f1ee2dc9577d8a0ca19e0",
+      "source_revision": "fdb12d405806ba10446f92e0d31a0f5a5852b3fa909b7d3a872202bd3b319391",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "c83ee211522f30cd5e5d11a1f2ed05f4f12f5cbe56db0e1e0b3f055301bcfc0b",
+      "source_revision": "fdb12d405806ba10446f92e0d31a0f5a5852b3fa909b7d3a872202bd3b319391",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "7b4080f283eb1cf59722413debd3d59f47af61678ebacbcc984f544e2ef3330e",
+      "source_revision": "8564d1a15500c76d594eb443b5756b5a06c24d0586992bdfea4ab46a24593aa6",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "039275a39bd6728fdde8d7cf9fba65466d23360a2d9230ecb9f7d59e9b0db65e",
+      "source_revision": "499b1159e1316c5ad403527b887e1856dbfcccf897630604270d01abd6f034c8",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "4a73301f2128881e9eb1f832c98cf376ef8edccb834304fb65f7188f2b902b0e",
+      "source_revision": "499b1159e1316c5ad403527b887e1856dbfcccf897630604270d01abd6f034c8",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "932c703359a47820cbc638094b0377322c476785df18bbab926340ae95e63b4d",
+      "source_revision": "499b1159e1316c5ad403527b887e1856dbfcccf897630604270d01abd6f034c8",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "106b77f9525ea20d5687e4e1a4d1709274aab41b3520720d527f1b7b1bcf407f",
+      "source_revision": "499b1159e1316c5ad403527b887e1856dbfcccf897630604270d01abd6f034c8",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "54635ebcad44863752a5b4facfc7f130508b00a5130fe4a838c1c10d76bb458a",
+      "source_revision": "fbd7fedc6056f1b79f8b6586d79689488c2ac9f6f51f1f480be007e381e2c8fe",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "1ad3035b0eb4ca64e8b26866fdab62278da9f7c09c277b810396c84115bebc99",
+      "source_revision": "fbd7fedc6056f1b79f8b6586d79689488c2ac9f6f51f1f480be007e381e2c8fe",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "acf34ce2ad19a536aa4757ee94ed532a1dad9cda934cb757f3d96c6fab0f76fe",
+      "source_revision": "fb1d09b813c819801544879f73578430232101032f5c67aada0a778541372a08",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "8fe73f191d9322faf1eec1fcda0ff69933429a4e82600bd22dcb1adea48ff883",
+      "source_revision": "fb1d09b813c819801544879f73578430232101032f5c67aada0a778541372a08",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "68a5f464cab3cd33b091c6e901cf4ad1187356722b432d85ca3f41069df80838",
+      "source_revision": "fb1d09b813c819801544879f73578430232101032f5c67aada0a778541372a08",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    },
+    {
+      "chunk_id": "bb6212050c4e35b35f506e13f54df831b2e892c160e72c438ca3560b6e763865",
+      "source_revision": "fb1d09b813c819801544879f73578430232101032f5c67aada0a778541372a08",
+      "tenant": "A",
+      "roles": [
+        "engineering"
+      ]
+    }
+  ]
+}

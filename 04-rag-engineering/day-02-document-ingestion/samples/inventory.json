@@ -1,0 +1,11 @@
+{
+  "dependencies": [
+    {
+      "artifact": "demo:widget",
+      "current_version": "1.2.0",
+      "target_version": "1.2.1",
+      "branch": "main",
+      "internal_debug": "DO_NOT_INDEX_SYNTHETIC_DEBUG"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "method": "BM25",
+    "segments": {
+      "all": {
+        "n": 11,
+        "recall1": 0.9090909090909091,
+        "recall3": 1.0,
+        "mrr": 0.9545454545454546
+      },
+      "paraphrase": {
+        "n": 7,
+        "recall1": 0.8571428571428571,
+        "recall3": 1.0,
+        "mrr": 0.9285714285714286
+      },
+      "identifier": {
+        "n": 4,
+        "recall1": 1.0,
+        "recall3": 1.0,
+        "mrr": 1.0
+      }
+    }
+  },
+  {
+    "method": "TF-IDF",
+    "segments": {
+      "all": {
+        "n": 11,
+        "recall1": 0.9090909090909091,
+        "recall3": 1.0,
+        "mrr": 0.9545454545454546
+      },
+      "paraphrase": {
+        "n": 7,
+        "recall1": 0.8571428571428571,
+        "recall3": 1.0,
+        "mrr": 0.9285714285714286
+      },
+      "identifier": {
+        "n": 4,
+        "recall1": 1.0,
+        "recall3": 1.0,
+        "mrr": 1.0
+      }
+    }
+  },
+  {
+    "method": "Day04 tiny dense",
+    "segments": {
+      "all": {
+        "n": 11,
+        "recall1": 0.18181818181818182,
+        "recall3": 0.6363636363636364,
+        "mrr": 0.36666666666666664
+      },
+      "paraphrase": {
+        "n": 7,
+        "recall1": 0.2857142857142857,
+        "recall3": 1.0,
+        "mrr": 0.5476190476190476
+      },
+      "identifier": {
+        "n": 4,
+        "recall1": 0.0,
+        "recall3": 0.0,
+        "mrr": 0.05
+      }
+    }
+  }
+]

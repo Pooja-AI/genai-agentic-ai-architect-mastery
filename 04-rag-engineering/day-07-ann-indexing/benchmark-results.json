@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "N": 1200,
+    "d": 32,
+    "queries": 32,
+    "k": 10,
+    "ivf_build_s": 0.05938532300001498,
+    "graph_build_s": 0.6981806029999689,
+    "pq_build_s": 0.08064524799999617,
+    "graph_levels": [
+      1200,
+      158,
+      14,
+      2
+    ],
+    "graph_links": 16329,
+    "pq_code_bytes_actual": 9600,
+    "pq_ideal_packed_bytes": 4800,
+    "raw_float32_bytes": 153600,
+    "pq_codebook_bytes": 2048
+  },
+  "rows": [
+    {
+      "method": "Exact",
+      "parameter": "all",
+      "recall_at_10": 1.0,
+      "avg_work": 1200.0,
+      "work_unit": "document distances",
+      "p50_ms": 0.1373334999925646,
+      "p95_ms": 0.30959929997891317
+    },
+    {
+      "method": "IVF-flat",
+      "parameter": 1,
+      "recall_at_10": 0.921875,
+      "avg_work": 45.53125,
+      "work_unit": "document distances (centroids excluded)",
+      "p50_ms": 0.019053500039944993,
+      "p95_ms": 0.03733464999129409
+    },
+    {
+      "method": "IVF-flat",
+      "parameter": 2,
+      "recall_at_10": 1.0,
+      "avg_work": 79.8125,
+      "work_unit": "document distances (centroids excluded)",
+      "p50_ms": 0.025500500015596117,
+      "p95_ms": 0.0809389000238525
+    },
+    {
+      "method": "IVF-flat",
+      "parameter": 4,
+      "recall_at_10": 1.0,
+      "avg_work": 160.90625,
+      "work_unit": "document distances (centroids excluded)",
+      "p50_ms": 0.03398650000008274,
+      "p95_ms": 0.09059045002857143
+    },
+    {
+      "method": "IVF-flat",
+      "parameter": 8,
+      "recall_at_10": 1.0,
+      "avg_work": 325.9375,
+      "work_unit": "document distances (centroids excluded)",
+      "p50_ms": 0.06195649999085617,
+      "p95_ms": 0.2249999500179456
+    },
+    {
+      "method": "IVF-flat",
+      "parameter": 32,
+      "recall_at_10": 1.0,
+      "avg_work": 1200.0,
+      "work_unit": "document distances (centroids excluded)",
+      "p50_ms": 0.16775699998561322,
+      "p95_ms": 0.2571895999864182
+    },
+    {
+      "method": "Teaching HNSW",
+      "parameter": 10,
+      "recall_at_10": 0.7375,
+      "avg_work": 86.78125,
+      "work_unit": "distance evaluations (all levels)",
+      "p50_ms": 0.18678699998986303,
+      "p95_ms": 0.3381888499973229
+    },
+    {
+      "method": "Teaching HNSW",
+      "parameter": 20,
+      "recall_at_10": 0.871875,
+      "avg_work": 107.1875,
+      "work_unit": "distance evaluations (all levels)",
+      "p50_ms": 0.2660879999609733,
+      "p95_ms": 0.478723250031976
+    },
+    {
+      "method": "Teaching HNSW",
+      "parameter": 40,
+      "recall_at_10": 0.90625,
+      "avg_work": 129.03125,
+      "work_unit": "distance evaluations (all levels)",
+      "p50_ms": 0.3585059999977602,
+      "p95_ms": 0.7919259000118472
+    },
+    {
+      "method": "Teaching HNSW",
+      "parameter": 80,
+      "recall_at_10": 1.0,
+      "avg_work": 243.9375,
+      "work_unit": "distance evaluations (all levels)",
+      "p50_ms": 0.7818064999867147,
+      "p95_ms": 1.7886327999946157
+    },
+    {
+      "method": "PQ",
+      "parameter": 0,
+      "recall_at_10": 0.4375,
+      "avg_work": 1200.0,
+      "work_unit": "compressed codes scanned (rerank extra)",
+      "p50_ms": 0.16619549998608818,
+      "p95_ms": 0.2804812500016851
+    },
+    {
+      "method": "PQ",
+      "parameter": 30,
+      "recall_at_10": 0.859375,
+      "avg_work": 1200.0,
+      "work_unit": "compressed codes scanned (rerank extra)",
+      "p50_ms": 0.18367000001262568,
+      "p95_ms": 0.32276334998755374
+    },
+    {
+      "method": "PQ",
+      "parameter": 100,
+      "recall_at_10": 1.0,
+      "avg_work": 1200.0,
+      "work_unit": "compressed codes scanned (rerank extra)",
+      "p50_ms": 0.1997820000099182,
+      "p95_ms": 0.3796418499803166
+    }
+  ]
+}

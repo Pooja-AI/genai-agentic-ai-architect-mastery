@@ -1,0 +1,45 @@
+[
+  {
+    "source": "policy.pdf",
+    "action": "create",
+    "retract": 0,
+    "publish": 2
+  },
+  {
+    "source": "compatibility.docx",
+    "action": "create",
+    "retract": 0,
+    "publish": 4
+  },
+  {
+    "source": "runbook.html",
+    "action": "create",
+    "retract": 0,
+    "publish": 4
+  },
+  {
+    "source": "inventory.json",
+    "action": "create",
+    "retract": 0,
+    "publish": 1
+  },
+  {
+    "source": "jobs.csv",
+    "action": "create",
+    "retract": 0,
+    "publish": 1
+  },
+  {
+    "source": "README.md",
+    "action": "create",
+    "retract": 0,
+    "publish": 4
+  },
+  {
+    "source": "scan.pdf",
+    "action": "quarantine",
+    "error": "NeedsOCR",
+    "retract": 0,
+    "publish": 0
+  }
+]
