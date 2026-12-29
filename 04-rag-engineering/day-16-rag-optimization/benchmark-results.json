@@ -1,0 +1,1732 @@
+{
+  "compression": {
+    "budget": 70,
+    "k": 3,
+    "summary": [
+      {
+        "mode": "full",
+        "slice": "all",
+        "n": 10,
+        "words": 61.5,
+        "coverage": 0.95,
+        "complete": 0.9
+      },
+      {
+        "mode": "full",
+        "slice": "single",
+        "n": 6,
+        "words": 60.5,
+        "coverage": 1.0,
+        "complete": 1
+      },
+      {
+        "mode": "full",
+        "slice": "compound",
+        "n": 4,
+        "words": 63,
+        "coverage": 0.875,
+        "complete": 0.75
+      },
+      {
+        "mode": "compressed",
+        "slice": "all",
+        "n": 10,
+        "words": 43.9,
+        "coverage": 0.95,
+        "complete": 0.9
+      },
+      {
+        "mode": "compressed",
+        "slice": "single",
+        "n": 6,
+        "words": 44.5,
+        "coverage": 1.0,
+        "complete": 1
+      },
+      {
+        "mode": "compressed",
+        "slice": "compound",
+        "n": 4,
+        "words": 43,
+        "coverage": 0.875,
+        "complete": 0.75
+      }
+    ],
+    "rows": [
+      {
+        "id": "q01",
+        "slice": "single",
+        "mode": "full",
+        "rank": [
+          "tree",
+          "sandbox",
+          "verify"
+        ],
+        "ids": [
+          "tree",
+          "sandbox",
+          "verify"
+        ],
+        "words": 69,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q01",
+        "slice": "single",
+        "mode": "compressed",
+        "rank": [
+          "tree",
+          "sandbox",
+          "verify"
+        ],
+        "ids": [
+          "tree",
+          "sandbox",
+          "verify"
+        ],
+        "words": 48,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q02",
+        "slice": "single",
+        "mode": "full",
+        "rank": [
+          "pom",
+          "pr",
+          "tree"
+        ],
+        "ids": [
+          "pom",
+          "pr",
+          "tree"
+        ],
+        "words": 64,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q02",
+        "slice": "single",
+        "mode": "compressed",
+        "rank": [
+          "pom",
+          "pr",
+          "tree"
+        ],
+        "ids": [
+          "pom",
+          "pr",
+          "tree"
+        ],
+        "words": 41,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q03",
+        "slice": "single",
+        "mode": "full",
+        "rank": [
+          "verify",
+          "sandbox",
+          "scan"
+        ],
+        "ids": [
+          "verify",
+          "sandbox"
+        ],
+        "words": 48,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": [
+          "scan"
+        ]
+      },
+      {
+        "id": "q03",
+        "slice": "single",
+        "mode": "compressed",
+        "rank": [
+          "verify",
+          "sandbox",
+          "scan"
+        ],
+        "ids": [
+          "verify",
+          "sandbox",
+          "scan"
+        ],
+        "words": 51,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q04",
+        "slice": "single",
+        "mode": "full",
+        "rank": [
+          "pr",
+          "audit",
+          "pom"
+        ],
+        "ids": [
+          "pr",
+          "audit",
+          "pom"
+        ],
+        "words": 67,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q04",
+        "slice": "single",
+        "mode": "compressed",
+        "rank": [
+          "pr",
+          "audit",
+          "pom"
+        ],
+        "ids": [
+          "pr",
+          "audit",
+          "pom"
+        ],
+        "words": 46,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q05",
+        "slice": "single",
+        "mode": "full",
+        "rank": [
+          "logs",
+          "audit",
+          "pom"
+        ],
+        "ids": [
+          "logs",
+          "audit",
+          "pom"
+        ],
+        "words": 67,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q05",
+        "slice": "single",
+        "mode": "compressed",
+        "rank": [
+          "logs",
+          "audit",
+          "pom"
+        ],
+        "ids": [
+          "logs",
+          "audit",
+          "pom"
+        ],
+        "words": 46,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q06",
+        "slice": "single",
+        "mode": "full",
+        "rank": [
+          "sandbox",
+          "verify"
+        ],
+        "ids": [
+          "sandbox",
+          "verify"
+        ],
+        "words": 48,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q06",
+        "slice": "single",
+        "mode": "compressed",
+        "rank": [
+          "sandbox",
+          "verify"
+        ],
+        "ids": [
+          "sandbox",
+          "verify"
+        ],
+        "words": 35,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q07",
+        "slice": "compound",
+        "mode": "full",
+        "rank": [
+          "tree",
+          "audit",
+          "bom"
+        ],
+        "ids": [
+          "tree",
+          "audit",
+          "bom"
+        ],
+        "words": 59,
+        "coverage": 0.5,
+        "complete": false,
+        "skipped": []
+      },
+      {
+        "id": "q07",
+        "slice": "compound",
+        "mode": "compressed",
+        "rank": [
+          "tree",
+          "audit",
+          "bom"
+        ],
+        "ids": [
+          "tree",
+          "audit",
+          "bom"
+        ],
+        "words": 39,
+        "coverage": 0.5,
+        "complete": false,
+        "skipped": []
+      },
+      {
+        "id": "q08",
+        "slice": "compound",
+        "mode": "full",
+        "rank": [
+          "verify",
+          "pr",
+          "audit"
+        ],
+        "ids": [
+          "verify",
+          "pr",
+          "audit"
+        ],
+        "words": 70,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q08",
+        "slice": "compound",
+        "mode": "compressed",
+        "rank": [
+          "verify",
+          "pr",
+          "audit"
+        ],
+        "ids": [
+          "verify",
+          "pr",
+          "audit"
+        ],
+        "words": 50,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q09",
+        "slice": "compound",
+        "mode": "full",
+        "rank": [
+          "audit",
+          "logs",
+          "archive"
+        ],
+        "ids": [
+          "audit",
+          "logs",
+          "archive"
+        ],
+        "words": 57,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q09",
+        "slice": "compound",
+        "mode": "compressed",
+        "rank": [
+          "audit",
+          "logs",
+          "archive"
+        ],
+        "ids": [
+          "audit",
+          "logs",
+          "archive"
+        ],
+        "words": 38,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q10",
+        "slice": "compound",
+        "mode": "full",
+        "rank": [
+          "sandbox",
+          "scan",
+          "logs"
+        ],
+        "ids": [
+          "sandbox",
+          "scan",
+          "logs"
+        ],
+        "words": 66,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      },
+      {
+        "id": "q10",
+        "slice": "compound",
+        "mode": "compressed",
+        "rank": [
+          "sandbox",
+          "scan",
+          "logs"
+        ],
+        "ids": [
+          "sandbox",
+          "scan",
+          "logs"
+        ],
+        "words": 45,
+        "coverage": 1.0,
+        "complete": true,
+        "skipped": []
+      }
+    ]
+  },
+  "replay": {
+    "repeats": 3,
+    "budget": 70,
+    "k": 3,
+    "ttl": 60,
+    "capacity": 128,
+    "summary": [
+      {
+        "mode": "baseline",
+        "n": 30,
+        "backend_calls": 30,
+        "hit_rate": 0,
+        "mean_words": 61.5,
+        "coverage": 0.95,
+        "complete_rate": 0.9,
+        "modeled_p50_ms": 655.4,
+        "modeled_p95_ms": 664.22,
+        "modeled_mean_cost": 0.001253,
+        "estimated_input_mean": 186.5
+      },
+      {
+        "mode": "optimized",
+        "n": 30,
+        "backend_calls": 10,
+        "hit_rate": 0.6666666666666666,
+        "mean_words": 43.9,
+        "coverage": 0.95,
+        "complete_rate": 0.9,
+        "modeled_p50_ms": 597.7,
+        "modeled_p95_ms": 652.62,
+        "modeled_mean_cost": 0.0009571333333333334,
+        "estimated_input_mean": 161.9
+      }
+    ],
+    "details": [
+      {
+        "mode": "baseline",
+        "time": 0,
+        "id": "q01",
+        "hit": false,
+        "words": 69,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 661.2,
+        "modeled_cost": 0.001274,
+        "estimated_input": 197,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 75.2,
+          "decode": 480,
+          "jitter": 11
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 1,
+        "id": "q02",
+        "hit": false,
+        "words": 64,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 661.2,
+        "modeled_cost": 0.00126,
+        "estimated_input": 190,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 71.2,
+          "decode": 480,
+          "jitter": 15
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 2,
+        "id": "q03",
+        "hit": false,
+        "words": 48,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 648.4,
+        "modeled_cost": 0.001216,
+        "estimated_input": 168,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 58.400000000000006,
+          "decode": 480,
+          "jitter": 15
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 3,
+        "id": "q04",
+        "hit": false,
+        "words": 67,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 657.6,
+        "modeled_cost": 0.001268,
+        "estimated_input": 194,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 73.6,
+          "decode": 480,
+          "jitter": 9
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 4,
+        "id": "q05",
+        "hit": false,
+        "words": 67,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 661.6,
+        "modeled_cost": 0.001268,
+        "estimated_input": 194,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 73.6,
+          "decode": 480,
+          "jitter": 13
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 5,
+        "id": "q06",
+        "hit": false,
+        "words": 48,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 640.4,
+        "modeled_cost": 0.001216,
+        "estimated_input": 168,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 58.400000000000006,
+          "decode": 480,
+          "jitter": 7
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 6,
+        "id": "q07",
+        "hit": false,
+        "words": 59,
+        "coverage": 0.5,
+        "complete": false,
+        "modeled_ms": 656.2,
+        "modeled_cost": 0.001246,
+        "estimated_input": 183,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 67.2,
+          "decode": 480,
+          "jitter": 14
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 7,
+        "id": "q08",
+        "hit": false,
+        "words": 70,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 651.0,
+        "modeled_cost": 0.001276,
+        "estimated_input": 198,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 76.0,
+          "decode": 480,
+          "jitter": 0
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 8,
+        "id": "q09",
+        "hit": false,
+        "words": 57,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 653.6,
+        "modeled_cost": 0.00124,
+        "estimated_input": 180,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 65.6,
+          "decode": 480,
+          "jitter": 13
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 9,
+        "id": "q10",
+        "hit": false,
+        "words": 66,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 655.8,
+        "modeled_cost": 0.001266,
+        "estimated_input": 193,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 72.80000000000001,
+          "decode": 480,
+          "jitter": 8
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 10,
+        "id": "q01",
+        "hit": false,
+        "words": 69,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 657.2,
+        "modeled_cost": 0.001274,
+        "estimated_input": 197,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 75.2,
+          "decode": 480,
+          "jitter": 7
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 11,
+        "id": "q02",
+        "hit": false,
+        "words": 64,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 666.2,
+        "modeled_cost": 0.00126,
+        "estimated_input": 190,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 71.2,
+          "decode": 480,
+          "jitter": 20
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 12,
+        "id": "q03",
+        "hit": false,
+        "words": 48,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 640.4,
+        "modeled_cost": 0.001216,
+        "estimated_input": 168,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 58.400000000000006,
+          "decode": 480,
+          "jitter": 7
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 13,
+        "id": "q04",
+        "hit": false,
+        "words": 67,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 648.6,
+        "modeled_cost": 0.001268,
+        "estimated_input": 194,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 73.6,
+          "decode": 480,
+          "jitter": 0
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 14,
+        "id": "q05",
+        "hit": false,
+        "words": 67,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 657.6,
+        "modeled_cost": 0.001268,
+        "estimated_input": 194,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 73.6,
+          "decode": 480,
+          "jitter": 9
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 15,
+        "id": "q06",
+        "hit": false,
+        "words": 48,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 642.4,
+        "modeled_cost": 0.001216,
+        "estimated_input": 168,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 58.400000000000006,
+          "decode": 480,
+          "jitter": 9
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 16,
+        "id": "q07",
+        "hit": false,
+        "words": 59,
+        "coverage": 0.5,
+        "complete": false,
+        "modeled_ms": 652.2,
+        "modeled_cost": 0.001246,
+        "estimated_input": 183,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 67.2,
+          "decode": 480,
+          "jitter": 10
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 17,
+        "id": "q08",
+        "hit": false,
+        "words": 70,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 655.0,
+        "modeled_cost": 0.001276,
+        "estimated_input": 198,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 76.0,
+          "decode": 480,
+          "jitter": 4
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 18,
+        "id": "q09",
+        "hit": false,
+        "words": 57,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 659.6,
+        "modeled_cost": 0.00124,
+        "estimated_input": 180,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 65.6,
+          "decode": 480,
+          "jitter": 19
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 19,
+        "id": "q10",
+        "hit": false,
+        "words": 66,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 656.8,
+        "modeled_cost": 0.001266,
+        "estimated_input": 193,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 72.80000000000001,
+          "decode": 480,
+          "jitter": 9
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 20,
+        "id": "q01",
+        "hit": false,
+        "words": 69,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 650.2,
+        "modeled_cost": 0.001274,
+        "estimated_input": 197,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 75.2,
+          "decode": 480,
+          "jitter": 0
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 21,
+        "id": "q02",
+        "hit": false,
+        "words": 64,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 653.2,
+        "modeled_cost": 0.00126,
+        "estimated_input": 190,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 71.2,
+          "decode": 480,
+          "jitter": 7
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 22,
+        "id": "q03",
+        "hit": false,
+        "words": 48,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 652.4,
+        "modeled_cost": 0.001216,
+        "estimated_input": 168,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 58.400000000000006,
+          "decode": 480,
+          "jitter": 19
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 23,
+        "id": "q04",
+        "hit": false,
+        "words": 67,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 656.6,
+        "modeled_cost": 0.001268,
+        "estimated_input": 194,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 73.6,
+          "decode": 480,
+          "jitter": 8
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 24,
+        "id": "q05",
+        "hit": false,
+        "words": 67,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 648.6,
+        "modeled_cost": 0.001268,
+        "estimated_input": 194,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 73.6,
+          "decode": 480,
+          "jitter": 0
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 25,
+        "id": "q06",
+        "hit": false,
+        "words": 48,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 637.4,
+        "modeled_cost": 0.001216,
+        "estimated_input": 168,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 58.400000000000006,
+          "decode": 480,
+          "jitter": 4
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 26,
+        "id": "q07",
+        "hit": false,
+        "words": 59,
+        "coverage": 0.5,
+        "complete": false,
+        "modeled_ms": 661.2,
+        "modeled_cost": 0.001246,
+        "estimated_input": 183,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 67.2,
+          "decode": 480,
+          "jitter": 19
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 27,
+        "id": "q08",
+        "hit": false,
+        "words": 70,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 671.0,
+        "modeled_cost": 0.001276,
+        "estimated_input": 198,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 76.0,
+          "decode": 480,
+          "jitter": 20
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 28,
+        "id": "q09",
+        "hit": false,
+        "words": 57,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 640.6,
+        "modeled_cost": 0.00124,
+        "estimated_input": 180,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 65.6,
+          "decode": 480,
+          "jitter": 0
+        }
+      },
+      {
+        "mode": "baseline",
+        "time": 29,
+        "id": "q10",
+        "hit": false,
+        "words": 66,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 661.8,
+        "modeled_cost": 0.001266,
+        "estimated_input": 193,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 0,
+          "retrieval": 55,
+          "compression": 0,
+          "prefill": 72.80000000000001,
+          "decode": 480,
+          "jitter": 14
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 0,
+        "id": "q01",
+        "hit": false,
+        "words": 48,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 652.4,
+        "modeled_cost": 0.0012360000000000001,
+        "estimated_input": 168,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 55,
+          "compression": 5,
+          "prefill": 58.400000000000006,
+          "decode": 480,
+          "jitter": 11
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 1,
+        "id": "q02",
+        "hit": false,
+        "words": 41,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 650.8,
+        "modeled_cost": 0.001216,
+        "estimated_input": 158,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 55,
+          "compression": 5,
+          "prefill": 52.800000000000004,
+          "decode": 480,
+          "jitter": 15
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 2,
+        "id": "q03",
+        "hit": false,
+        "words": 51,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 658.8,
+        "modeled_cost": 0.001244,
+        "estimated_input": 172,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 55,
+          "compression": 5,
+          "prefill": 60.800000000000004,
+          "decode": 480,
+          "jitter": 15
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 3,
+        "id": "q04",
+        "hit": false,
+        "words": 46,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 648.8,
+        "modeled_cost": 0.00123,
+        "estimated_input": 165,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 55,
+          "compression": 5,
+          "prefill": 56.800000000000004,
+          "decode": 480,
+          "jitter": 9
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 4,
+        "id": "q05",
+        "hit": false,
+        "words": 46,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 652.8,
+        "modeled_cost": 0.00123,
+        "estimated_input": 165,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 55,
+          "compression": 5,
+          "prefill": 56.800000000000004,
+          "decode": 480,
+          "jitter": 13
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 5,
+        "id": "q06",
+        "hit": false,
+        "words": 35,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 638.0,
+        "modeled_cost": 0.001198,
+        "estimated_input": 149,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 55,
+          "compression": 5,
+          "prefill": 48.0,
+          "decode": 480,
+          "jitter": 7
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 6,
+        "id": "q07",
+        "hit": false,
+        "words": 39,
+        "coverage": 0.5,
+        "complete": false,
+        "modeled_ms": 648.2,
+        "modeled_cost": 0.0012100000000000001,
+        "estimated_input": 155,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 55,
+          "compression": 5,
+          "prefill": 51.2,
+          "decode": 480,
+          "jitter": 14
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 7,
+        "id": "q08",
+        "hit": false,
+        "words": 50,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 643.0,
+        "modeled_cost": 0.00124,
+        "estimated_input": 170,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 55,
+          "compression": 5,
+          "prefill": 60.0,
+          "decode": 480,
+          "jitter": 0
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 8,
+        "id": "q09",
+        "hit": false,
+        "words": 38,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 646.4,
+        "modeled_cost": 0.001208,
+        "estimated_input": 154,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 55,
+          "compression": 5,
+          "prefill": 50.400000000000006,
+          "decode": 480,
+          "jitter": 13
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 9,
+        "id": "q10",
+        "hit": false,
+        "words": 45,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 647.0,
+        "modeled_cost": 0.001226,
+        "estimated_input": 163,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 55,
+          "compression": 5,
+          "prefill": 56.0,
+          "decode": 480,
+          "jitter": 8
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 10,
+        "id": "q01",
+        "hit": true,
+        "words": 48,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 593.4,
+        "modeled_cost": 0.000836,
+        "estimated_input": 168,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 58.400000000000006,
+          "decode": 480,
+          "jitter": 7
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 11,
+        "id": "q02",
+        "hit": true,
+        "words": 41,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 600.8,
+        "modeled_cost": 0.0008160000000000001,
+        "estimated_input": 158,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 52.800000000000004,
+          "decode": 480,
+          "jitter": 20
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 12,
+        "id": "q03",
+        "hit": true,
+        "words": 51,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 595.8,
+        "modeled_cost": 0.000844,
+        "estimated_input": 172,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 60.800000000000004,
+          "decode": 480,
+          "jitter": 7
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 13,
+        "id": "q04",
+        "hit": true,
+        "words": 46,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 584.8,
+        "modeled_cost": 0.00083,
+        "estimated_input": 165,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 56.800000000000004,
+          "decode": 480,
+          "jitter": 0
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 14,
+        "id": "q05",
+        "hit": true,
+        "words": 46,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 593.8,
+        "modeled_cost": 0.00083,
+        "estimated_input": 165,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 56.800000000000004,
+          "decode": 480,
+          "jitter": 9
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 15,
+        "id": "q06",
+        "hit": true,
+        "words": 35,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 585.0,
+        "modeled_cost": 0.0007980000000000001,
+        "estimated_input": 149,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 48.0,
+          "decode": 480,
+          "jitter": 9
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 16,
+        "id": "q07",
+        "hit": true,
+        "words": 39,
+        "coverage": 0.5,
+        "complete": false,
+        "modeled_ms": 589.2,
+        "modeled_cost": 0.0008100000000000001,
+        "estimated_input": 155,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 51.2,
+          "decode": 480,
+          "jitter": 10
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 17,
+        "id": "q08",
+        "hit": true,
+        "words": 50,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 592.0,
+        "modeled_cost": 0.00084,
+        "estimated_input": 170,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 60.0,
+          "decode": 480,
+          "jitter": 4
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 18,
+        "id": "q09",
+        "hit": true,
+        "words": 38,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 597.4,
+        "modeled_cost": 0.000808,
+        "estimated_input": 154,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 50.400000000000006,
+          "decode": 480,
+          "jitter": 19
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 19,
+        "id": "q10",
+        "hit": true,
+        "words": 45,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 593.0,
+        "modeled_cost": 0.000826,
+        "estimated_input": 163,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 56.0,
+          "decode": 480,
+          "jitter": 9
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 20,
+        "id": "q01",
+        "hit": true,
+        "words": 48,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 586.4,
+        "modeled_cost": 0.000836,
+        "estimated_input": 168,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 58.400000000000006,
+          "decode": 480,
+          "jitter": 0
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 21,
+        "id": "q02",
+        "hit": true,
+        "words": 41,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 587.8,
+        "modeled_cost": 0.0008160000000000001,
+        "estimated_input": 158,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 52.800000000000004,
+          "decode": 480,
+          "jitter": 7
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 22,
+        "id": "q03",
+        "hit": true,
+        "words": 51,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 607.8,
+        "modeled_cost": 0.000844,
+        "estimated_input": 172,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 60.800000000000004,
+          "decode": 480,
+          "jitter": 19
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 23,
+        "id": "q04",
+        "hit": true,
+        "words": 46,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 592.8,
+        "modeled_cost": 0.00083,
+        "estimated_input": 165,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 56.800000000000004,
+          "decode": 480,
+          "jitter": 8
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 24,
+        "id": "q05",
+        "hit": true,
+        "words": 46,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 584.8,
+        "modeled_cost": 0.00083,
+        "estimated_input": 165,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 56.800000000000004,
+          "decode": 480,
+          "jitter": 0
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 25,
+        "id": "q06",
+        "hit": true,
+        "words": 35,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 580.0,
+        "modeled_cost": 0.0007980000000000001,
+        "estimated_input": 149,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 48.0,
+          "decode": 480,
+          "jitter": 4
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 26,
+        "id": "q07",
+        "hit": true,
+        "words": 39,
+        "coverage": 0.5,
+        "complete": false,
+        "modeled_ms": 598.2,
+        "modeled_cost": 0.0008100000000000001,
+        "estimated_input": 155,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 51.2,
+          "decode": 480,
+          "jitter": 19
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 27,
+        "id": "q08",
+        "hit": true,
+        "words": 50,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 608.0,
+        "modeled_cost": 0.00084,
+        "estimated_input": 170,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 60.0,
+          "decode": 480,
+          "jitter": 20
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 28,
+        "id": "q09",
+        "hit": true,
+        "words": 38,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 578.4,
+        "modeled_cost": 0.000808,
+        "estimated_input": 154,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 50.400000000000006,
+          "decode": 480,
+          "jitter": 0
+        }
+      },
+      {
+        "mode": "optimized",
+        "time": 29,
+        "id": "q10",
+        "hit": true,
+        "words": 45,
+        "coverage": 1.0,
+        "complete": true,
+        "modeled_ms": 598.0,
+        "modeled_cost": 0.000826,
+        "estimated_input": 163,
+        "stages": {
+          "fixed": 40,
+          "cache_lookup": 3,
+          "retrieval": 0,
+          "compression": 5,
+          "prefill": 56.0,
+          "decode": 480,
+          "jitter": 14
+        }
+      }
+    ]
+  }
+}

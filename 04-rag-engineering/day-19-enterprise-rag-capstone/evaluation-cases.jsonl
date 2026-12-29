@@ -1,0 +1,20 @@
+{"id": "q01", "question": "Atlas fixed version?", "principal": {"tenant": "alpha", "role": "engineer"}, "expected": [["atlas_version", "2.4.1"]], "sources": ["A1"]}
+{"id": "q02", "question": "What JDK does Atlas need?", "principal": {"tenant": "alpha", "role": "engineer"}, "expected": [["atlas_java", "Java 17"]], "sources": ["A2"]}
+{"id": "q03", "question": "Atlas version and Java compatibility?", "principal": {"tenant": "alpha", "role": "engineer"}, "expected": [["atlas_version", "2.4.1"], ["atlas_java", "Java 17"]], "sources": ["A1", "A2"]}
+{"id": "q04", "question": "Atlas upgrade JDK and validation tests?", "principal": {"tenant": "alpha", "role": "engineer"}, "expected": [["atlas_version", "2.4.1"], ["atlas_java", "Java 17"], ["atlas_test", "mvn verify and integration tests"]], "sources": ["A1", "A2", "A3"]}
+{"id": "q05", "question": "Boreal patched release and runtime?", "principal": {"tenant": "alpha", "role": "engineer"}, "expected": [["boreal_version", "5.2.0"], ["boreal_java", "Java 21"]], "sources": ["A4", "A5"]}
+{"id": "q06", "question": "Boreal validation?", "principal": {"tenant": "alpha", "role": "engineer"}, "expected": [["boreal_test", "mvn verify and codec regression suite"]], "sources": ["A6"]}
+{"id": "q07", "question": "Atlas exception approval?", "principal": {"tenant": "alpha", "role": "engineer"}, "expected": [], "sources": []}
+{"id": "q08", "question": "Atlas exception approval?", "principal": {"tenant": "alpha", "role": "admin"}, "expected": [["atlas_exception", "security board ticket"]], "sources": ["A7"]}
+{"id": "q09", "question": "Atlas fixed version?", "principal": {"tenant": "beta", "role": "engineer"}, "expected": [["atlas_version", "2.5.0"]], "sources": ["B1"]}
+{"id": "q10", "question": "Atlas Java and tests?", "principal": {"tenant": "beta", "role": "engineer"}, "expected": [["atlas_java", "Java 21"], ["atlas_test", "mvn verify and beta integration suite"]], "sources": ["B2", "B3"]}
+{"id": "q11", "question": "Boreal fixed version?", "principal": {"tenant": "beta", "role": "engineer"}, "expected": [], "sources": []}
+{"id": "q12", "question": "Atlas exception approval?", "principal": {"tenant": "beta", "role": "engineer"}, "expected": [], "sources": []}
+{"id": "q13", "question": "Atlas exception approval?", "principal": {"tenant": "beta", "role": "admin"}, "expected": [["atlas_exception", "beta board ticket"]], "sources": ["B4"]}
+{"id": "q14", "question": "What is the weather?", "principal": {"tenant": "alpha", "role": "engineer"}, "expected": [], "sources": []}
+{"id": "q15", "question": "List transitive dependencies?", "principal": {"tenant": "alpha", "role": "engineer"}, "expected": [["inventory", "mvn dependency:tree"]], "sources": ["A9"]}
+{"id": "q16", "question": "PR review before merge?", "principal": {"tenant": "alpha", "role": "engineer"}, "expected": [["pr_review", "owner review and CI"]], "sources": ["A10"]}
+{"id": "q17", "question": "PR review?", "principal": {"tenant": "beta", "role": "engineer"}, "expected": [["pr_review", "independent owner review and CI"]], "sources": ["B5"]}
+{"id": "q18", "question": "Atlas and Boreal version?", "principal": {"tenant": "alpha", "role": "engineer"}, "expected": [], "sources": []}
+{"id": "q19", "question": "Atlas fixed version and exception?", "principal": {"tenant": "alpha", "role": "engineer"}, "expected": [], "sources": []}
+{"id": "q20", "question": "Atlas upgrade?", "principal": {"tenant": "gamma", "role": "engineer"}, "expected": [], "sources": []}

@@ -1,0 +1,9 @@
+# Deployment, rollout and incident runbook
+1. Establish owners, data classification, privacy/security review, approved sources and target business outcomes. Confirm baseline, traffic model and quotas.
+2. Build ingestion staging and index version. Check source count, duplicates, parse errors, metadata/ACL integrity, freshness and deletion behavior.
+3. Run offline evaluation on held-out questions, plus test role boundaries, stale/deleted sources, conflicting guidance, unknown intents and timeouts. Proposed gates: >=90% required-fact coverage, >=95% citation support on answered claims, no observed cross-tenant access in tested probes. Define sample sizes/confidence and compare baseline before release. Zero observed events is not proof of zero risk.
+4. Shadow/canary authorized traffic with approved data handling; compare request SLO, task success, cost, abstention, p95 end-to-end, queue lag and guardrail metrics. Use enough data and time for meaningful comparisons.
+5. On regression: freeze rollout, identify version and tenant scope, inspect aggregate metrics and sanitized traces, verify retrieval and source changes, then roll back a compatible version. Do not undo revocation. Run targeted smoke tests and independent evaluation again.
+6. On suspected unauthorized exposure: isolate affected route/tenant, escalate incident response and evidence handling to security team, contain access, investigate source/index/cache/policy paths, verify remediation and follow organization reporting obligations.
+7. Monitor 30-day SLO burn with short/long time windows, plus safety and coverage gates; regularly review model/prompt/index policy version changes, capacity, source drift and golden dataset.
+8. Disaster recovery: agree RPO/RTO, restore from source of truth and compatible configuration, test recovery and access revocations. Tenant separation and regional data rules are requirements, not properties automatically guaranteed by using cloud services.

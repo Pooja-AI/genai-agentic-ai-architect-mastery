@@ -1,0 +1,147 @@
+{
+  "evaluation_at_3": {
+    "sparse": {
+      "recall": 0.9722222222222222,
+      "precision": 0.4166666666666667,
+      "mrr": 1.0,
+      "ndcg": 0.9753265074195112
+    },
+    "hash": {
+      "recall": 0.9444444444444445,
+      "precision": 0.38888888888888884,
+      "mrr": 1.0,
+      "ndcg": 0.9608934394981036
+    },
+    "hybrid": {
+      "recall": 0.9722222222222222,
+      "precision": 0.4166666666666667,
+      "mrr": 1.0,
+      "ndcg": 0.9804467197490517
+    },
+    "rerank": {
+      "recall": 1.0,
+      "precision": 0.4444444444444444,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    "decompose": {
+      "recall": 1.0,
+      "precision": 0.4444444444444444,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    }
+  },
+  "evaluation_by_k": {
+    "1": {
+      "sparse": {
+        "recall": 0.8888888888888888,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "hash": {
+        "recall": 0.8888888888888888,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "hybrid": {
+        "recall": 0.8888888888888888,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "rerank": {
+        "recall": 0.8888888888888888,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    },
+    "2": {
+      "sparse": {
+        "recall": 0.9166666666666666,
+        "precision": 0.5416666666666666,
+        "mrr": 1.0,
+        "ndcg": 0.9677622660637882
+      },
+      "hash": {
+        "recall": 0.9444444444444445,
+        "precision": 0.5833333333333334,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "hybrid": {
+        "recall": 0.9444444444444445,
+        "precision": 0.5833333333333334,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "rerank": {
+        "recall": 0.9444444444444445,
+        "precision": 0.5833333333333334,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    },
+    "3": {
+      "sparse": {
+        "recall": 0.9722222222222222,
+        "precision": 0.4166666666666667,
+        "mrr": 1.0,
+        "ndcg": 0.9753265074195112
+      },
+      "hash": {
+        "recall": 0.9444444444444445,
+        "precision": 0.38888888888888884,
+        "mrr": 1.0,
+        "ndcg": 0.9608934394981036
+      },
+      "hybrid": {
+        "recall": 0.9722222222222222,
+        "precision": 0.4166666666666667,
+        "mrr": 1.0,
+        "ndcg": 0.9804467197490517
+      },
+      "rerank": {
+        "recall": 1.0,
+        "precision": 0.4444444444444444,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    },
+    "4": {
+      "sparse": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.9921687862945568
+      },
+      "hash": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.9945779972481948
+      },
+      "hybrid": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 0.9972889986240974
+      },
+      "rerank": {
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  "capacity": {
+    "mean_inflight_at_peak": 36.0,
+    "vector_gb": 9.216,
+    "monthly_model_cost": 5400.0,
+    "burn_rate": 4.999999999999996
+  },
+  "note": "synthetic relevance labels and hypothetical cost; no production claims"
+}

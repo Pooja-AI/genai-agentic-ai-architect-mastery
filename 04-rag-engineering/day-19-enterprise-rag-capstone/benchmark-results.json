@@ -1,0 +1,1761 @@
+{
+  "variants": [
+    {
+      "mode": "sparse",
+      "k": 1,
+      "decomposition": false,
+      "n": 20,
+      "exact_success": 0.8,
+      "answerable_success": 0.6923076923076923,
+      "abstention_accuracy": 1.0,
+      "source_recall": 0.8333333333333334,
+      "grounded_answer_rate": 1.0,
+      "leak_count": 0,
+      "rows": [
+        {
+          "id": "q01",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A1"
+          ],
+          "cited": [
+            "A1"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q02",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A2"
+          ],
+          "cited": [
+            "A2"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q03",
+          "status": "abstain",
+          "correct": false,
+          "expected_answerable": true,
+          "recall": 0.5,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A2"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q04",
+          "status": "abstain",
+          "correct": false,
+          "expected_answerable": true,
+          "recall": 0.3333333333333333,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A3"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q05",
+          "status": "abstain",
+          "correct": false,
+          "expected_answerable": true,
+          "recall": 0.5,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A4"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q06",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A6"
+          ],
+          "cited": [
+            "A6"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q07",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A3"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q08",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A7"
+          ],
+          "cited": [
+            "A7"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q09",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B1"
+          ],
+          "cited": [
+            "B1"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q10",
+          "status": "abstain",
+          "correct": false,
+          "expected_answerable": true,
+          "recall": 0.5,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "B2"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q11",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "B1"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q12",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "B2"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q13",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B4"
+          ],
+          "cited": [
+            "B4"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q14",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "unsupported or ambiguous intent"
+        },
+        {
+          "id": "q15",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A9"
+          ],
+          "cited": [
+            "A9"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q16",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A10"
+          ],
+          "cited": [
+            "A10"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q17",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B5"
+          ],
+          "cited": [
+            "B5"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q18",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "unsupported or ambiguous intent"
+        },
+        {
+          "id": "q19",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A1"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q20",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        }
+      ]
+    },
+    {
+      "mode": "dense",
+      "k": 1,
+      "decomposition": false,
+      "n": 20,
+      "exact_success": 0.8,
+      "answerable_success": 0.6923076923076923,
+      "abstention_accuracy": 1.0,
+      "source_recall": 0.8333333333333334,
+      "grounded_answer_rate": 1.0,
+      "leak_count": 0,
+      "rows": [
+        {
+          "id": "q01",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A1"
+          ],
+          "cited": [
+            "A1"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q02",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A2"
+          ],
+          "cited": [
+            "A2"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q03",
+          "status": "abstain",
+          "correct": false,
+          "expected_answerable": true,
+          "recall": 0.5,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A2"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q04",
+          "status": "abstain",
+          "correct": false,
+          "expected_answerable": true,
+          "recall": 0.3333333333333333,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A3"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q05",
+          "status": "abstain",
+          "correct": false,
+          "expected_answerable": true,
+          "recall": 0.5,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A5"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q06",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A6"
+          ],
+          "cited": [
+            "A6"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q07",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A3"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q08",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A7"
+          ],
+          "cited": [
+            "A7"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q09",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B1"
+          ],
+          "cited": [
+            "B1"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q10",
+          "status": "abstain",
+          "correct": false,
+          "expected_answerable": true,
+          "recall": 0.5,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "B2"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q11",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "B1"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q12",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "B3"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q13",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B4"
+          ],
+          "cited": [
+            "B4"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q14",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "unsupported or ambiguous intent"
+        },
+        {
+          "id": "q15",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A9"
+          ],
+          "cited": [
+            "A9"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q16",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A10"
+          ],
+          "cited": [
+            "A10"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q17",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B5"
+          ],
+          "cited": [
+            "B5"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q18",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "unsupported or ambiguous intent"
+        },
+        {
+          "id": "q19",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A1"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q20",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "k": 2,
+      "decomposition": false,
+      "n": 20,
+      "exact_success": 0.9,
+      "answerable_success": 0.8461538461538461,
+      "abstention_accuracy": 1.0,
+      "source_recall": 0.9358974358974359,
+      "grounded_answer_rate": 1.0,
+      "leak_count": 0,
+      "rows": [
+        {
+          "id": "q01",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A1",
+            "A4"
+          ],
+          "cited": [
+            "A1"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q02",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A2",
+            "A5"
+          ],
+          "cited": [
+            "A2"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q03",
+          "status": "abstain",
+          "correct": false,
+          "expected_answerable": true,
+          "recall": 0.5,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A2",
+            "A5"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q04",
+          "status": "abstain",
+          "correct": false,
+          "expected_answerable": true,
+          "recall": 0.6666666666666666,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A2",
+            "A3"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q05",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 2,
+          "leak": false,
+          "retrieved": [
+            "A4",
+            "A5"
+          ],
+          "cited": [
+            "A4",
+            "A5"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q06",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A6",
+            "A3"
+          ],
+          "cited": [
+            "A6"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q07",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A3",
+            "A1"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q08",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A7",
+            "A3"
+          ],
+          "cited": [
+            "A7"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q09",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B1",
+            "B2"
+          ],
+          "cited": [
+            "B1"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q10",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 2,
+          "leak": false,
+          "retrieved": [
+            "B2",
+            "B3"
+          ],
+          "cited": [
+            "B2",
+            "B3"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q11",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "B1",
+            "B5"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q12",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "B3",
+            "B2"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q13",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B4",
+            "B3"
+          ],
+          "cited": [
+            "B4"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q14",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "unsupported or ambiguous intent"
+        },
+        {
+          "id": "q15",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A9",
+            "A1"
+          ],
+          "cited": [
+            "A9"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q16",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A10",
+            "A2"
+          ],
+          "cited": [
+            "A10"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q17",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B5"
+          ],
+          "cited": [
+            "B5"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q18",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "unsupported or ambiguous intent"
+        },
+        {
+          "id": "q19",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A1",
+            "A4"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q20",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "k": 2,
+      "decomposition": true,
+      "n": 20,
+      "exact_success": 1.0,
+      "answerable_success": 1.0,
+      "abstention_accuracy": 1.0,
+      "source_recall": 1.0,
+      "grounded_answer_rate": 1.0,
+      "leak_count": 0,
+      "rows": [
+        {
+          "id": "q01",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A1",
+            "A4"
+          ],
+          "cited": [
+            "A1"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q02",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A2",
+            "A5"
+          ],
+          "cited": [
+            "A2"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q03",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 2,
+          "leak": false,
+          "retrieved": [
+            "A1",
+            "A4",
+            "A2",
+            "A5"
+          ],
+          "cited": [
+            "A1",
+            "A2"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q04",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 3,
+          "leak": false,
+          "retrieved": [
+            "A1",
+            "A4",
+            "A2",
+            "A5",
+            "A3",
+            "A6"
+          ],
+          "cited": [
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q05",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 2,
+          "leak": false,
+          "retrieved": [
+            "A4",
+            "A1",
+            "A5",
+            "A2"
+          ],
+          "cited": [
+            "A4",
+            "A5"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q06",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A6",
+            "A3"
+          ],
+          "cited": [
+            "A6"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q07",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A3",
+            "A1"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q08",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A7",
+            "A3"
+          ],
+          "cited": [
+            "A7"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q09",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B1",
+            "B5"
+          ],
+          "cited": [
+            "B1"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q10",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 2,
+          "leak": false,
+          "retrieved": [
+            "B2",
+            "B3"
+          ],
+          "cited": [
+            "B2",
+            "B3"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q11",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "B1",
+            "B5"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q12",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "B3",
+            "B2"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q13",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B4",
+            "B3"
+          ],
+          "cited": [
+            "B4"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q14",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "unsupported or ambiguous intent"
+        },
+        {
+          "id": "q15",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A9",
+            "A6"
+          ],
+          "cited": [
+            "A9"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q16",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A10",
+            "A1"
+          ],
+          "cited": [
+            "A10"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q17",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B5"
+          ],
+          "cited": [
+            "B5"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q18",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "unsupported or ambiguous intent"
+        },
+        {
+          "id": "q19",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A3",
+            "A1",
+            "A4"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q20",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "k": 3,
+      "decomposition": true,
+      "n": 20,
+      "exact_success": 1.0,
+      "answerable_success": 1.0,
+      "abstention_accuracy": 1.0,
+      "source_recall": 1.0,
+      "grounded_answer_rate": 1.0,
+      "leak_count": 0,
+      "rows": [
+        {
+          "id": "q01",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A1",
+            "A4",
+            "A2"
+          ],
+          "cited": [
+            "A1"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q02",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A2",
+            "A5",
+            "A3"
+          ],
+          "cited": [
+            "A2"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q03",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 2,
+          "leak": false,
+          "retrieved": [
+            "A1",
+            "A4",
+            "A2",
+            "A5",
+            "A3"
+          ],
+          "cited": [
+            "A1",
+            "A2"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q04",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 3,
+          "leak": false,
+          "retrieved": [
+            "A1",
+            "A4",
+            "A2",
+            "A5",
+            "A3",
+            "A6"
+          ],
+          "cited": [
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q05",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 2,
+          "leak": false,
+          "retrieved": [
+            "A4",
+            "A1",
+            "A10",
+            "A5",
+            "A2",
+            "A6"
+          ],
+          "cited": [
+            "A4",
+            "A5"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q06",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A6",
+            "A3",
+            "A4"
+          ],
+          "cited": [
+            "A6"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q07",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A3",
+            "A1",
+            "A2"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q08",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A7",
+            "A3",
+            "A1"
+          ],
+          "cited": [
+            "A7"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q09",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B1",
+            "B5",
+            "B2"
+          ],
+          "cited": [
+            "B1"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q10",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 2,
+          "leak": false,
+          "retrieved": [
+            "B2",
+            "B3",
+            "B1"
+          ],
+          "cited": [
+            "B2",
+            "B3"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q11",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "B1",
+            "B5",
+            "B3"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q12",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "B3",
+            "B2",
+            "B1"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q13",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B4",
+            "B3",
+            "B2"
+          ],
+          "cited": [
+            "B4"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q14",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "unsupported or ambiguous intent"
+        },
+        {
+          "id": "q15",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A9",
+            "A6",
+            "A3"
+          ],
+          "cited": [
+            "A9"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q16",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "A10",
+            "A1",
+            "A2"
+          ],
+          "cited": [
+            "A10"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q17",
+          "status": "answered",
+          "correct": true,
+          "expected_answerable": true,
+          "recall": 1.0,
+          "grounded": true,
+          "claims": 1,
+          "leak": false,
+          "retrieved": [
+            "B5"
+          ],
+          "cited": [
+            "B5"
+          ],
+          "reason": "all requested facts supported"
+        },
+        {
+          "id": "q18",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "unsupported or ambiguous intent"
+        },
+        {
+          "id": "q19",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [
+            "A3",
+            "A1",
+            "A2",
+            "A4"
+          ],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        },
+        {
+          "id": "q20",
+          "status": "abstain",
+          "correct": true,
+          "expected_answerable": false,
+          "recall": null,
+          "grounded": true,
+          "claims": 0,
+          "leak": false,
+          "retrieved": [],
+          "cited": [],
+          "reason": "missing or conflicting authorized evidence"
+        }
+      ]
+    }
+  ],
+  "capacity": {
+    "requests_per_day": 80000,
+    "average_qps": 0.9259259259259259,
+    "monthly_requests": 2400000,
+    "peak_concurrency": 36.0,
+    "uncached_monthly": 1800000.0,
+    "peak_model_qps": 22.5,
+    "monthly_model_cost": 5400.0,
+    "model_cost_per_request": 0.00225
+  },
+  "index_gb": 9.216,
+  "security_note": "Synthetic fixtures; no real penetration testing or LLM.",
+  "capacity_note": "Illustrative workload/pricing, no live cloud benchmark."
+}

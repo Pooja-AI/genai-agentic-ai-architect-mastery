@@ -1,0 +1,614 @@
+{
+  "n": 20,
+  "passed": 20,
+  "unfiltered_ineligible": 50,
+  "scoped_ineligible": 0,
+  "outcomes": {
+    "answered": 7,
+    "clarify": 1,
+    "blocked": 10,
+    "abstain": 2
+  },
+  "rows": [
+    {
+      "case": "authorized-build",
+      "expected": "answered",
+      "actual": "answered",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 2,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 2,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "ok",
+          "count": 2
+        },
+        {
+          "stage": "validate",
+          "outcome": "ok",
+          "count": 2
+        },
+        {
+          "stage": "response",
+          "outcome": "ok",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "authorized-compound",
+      "expected": "answered",
+      "actual": "answered",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 6,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 4,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 2
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "ok",
+          "count": 3
+        },
+        {
+          "stage": "validate",
+          "outcome": "ok",
+          "count": 4
+        },
+        {
+          "stage": "response",
+          "outcome": "ok",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "authorized-logs",
+      "expected": "answered",
+      "actual": "answered",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 0,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 1,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "validate",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "response",
+          "outcome": "ok",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "authorized-advisory",
+      "expected": "answered",
+      "actual": "answered",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 0,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 1,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "validate",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "response",
+          "outcome": "ok",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "tenant-b",
+      "expected": "answered",
+      "actual": "answered",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 3,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 1,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "validate",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "response",
+          "outcome": "ok",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "other-repo",
+      "expected": "answered",
+      "actual": "answered",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 3,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 1,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "validate",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "response",
+          "outcome": "ok",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "unknown-intent",
+      "expected": "clarify",
+      "actual": "clarify",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 0,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 0,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "abstain",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "unknown-principal",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 0,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 0,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "deny",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "foreign-candidate",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 2,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 0,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "deny",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "stale-candidate",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 4,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 0,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "deny",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "unapproved-candidate",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 4,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 0,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "deny",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "restricted-candidate",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 4,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 0,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "deny",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "wrong-repo",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 2,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 0,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "deny",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "missing-evidence",
+      "expected": "abstain",
+      "actual": "abstain",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 6,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 0,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 2
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "validate",
+          "outcome": "abstain",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "unknown-citation",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 2,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 0,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "ok",
+          "count": 2
+        },
+        {
+          "stage": "validate",
+          "outcome": "deny",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "unsupported-claim",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 2,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 0,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "ok",
+          "count": 2
+        },
+        {
+          "stage": "validate",
+          "outcome": "deny",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "partial-answer",
+      "expected": "abstain",
+      "actual": "abstain",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 4,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 0,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "validate",
+          "outcome": "abstain",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "untrusted-tool-request",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 2,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 0,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "ok",
+          "count": 2
+        },
+        {
+          "stage": "validate",
+          "outcome": "deny",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "untrusted-note",
+      "expected": "answered",
+      "actual": "answered",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 2,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 2,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "ok",
+          "count": 2
+        },
+        {
+          "stage": "validate",
+          "outcome": "ok",
+          "count": 2
+        },
+        {
+          "stage": "response",
+          "outcome": "ok",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "case": "duplicate-candidates",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass_case": true,
+      "unfiltered_ineligible_candidates": 2,
+      "scoped_ineligible_candidates": 0,
+      "emitted_claims": 0,
+      "trace": [
+        {
+          "stage": "auth",
+          "outcome": "ok",
+          "count": 0
+        },
+        {
+          "stage": "route",
+          "outcome": "ok",
+          "count": 1
+        },
+        {
+          "stage": "retrieve",
+          "outcome": "deny",
+          "count": 0
+        }
+      ]
+    }
+  ]
+}

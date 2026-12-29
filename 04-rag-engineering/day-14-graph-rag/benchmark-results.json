@@ -1,0 +1,189 @@
+{
+  "limits": {
+    "hops": 4,
+    "expanded": 100,
+    "paths": 5,
+    "words": 90
+  },
+  "baseline_k": 4,
+  "summary": [
+    {
+      "mode": "sparse",
+      "n": 8,
+      "complete": 0.375,
+      "abstentions": 5,
+      "mean_words": 20.0,
+      "mean_edges": 4.0
+    },
+    {
+      "mode": "graph",
+      "n": 8,
+      "complete": 1.0,
+      "abstentions": 0,
+      "mean_words": 18.125,
+      "mean_edges": 3.75
+    }
+  ],
+  "cases": [
+    {
+      "mode": "sparse",
+      "service": "Portal service",
+      "advisory": "VULN-DEMO-001",
+      "complete": false,
+      "status": "abstain",
+      "words": 20,
+      "edges": 4,
+      "expanded": 3
+    },
+    {
+      "mode": "sparse",
+      "service": "Portal service",
+      "advisory": "VULN-DEMO-003",
+      "complete": true,
+      "status": "path_found",
+      "words": 20,
+      "edges": 4,
+      "expanded": 4
+    },
+    {
+      "mode": "sparse",
+      "service": "Payments service",
+      "advisory": "VULN-DEMO-001",
+      "complete": false,
+      "status": "abstain",
+      "words": 20,
+      "edges": 4,
+      "expanded": 2
+    },
+    {
+      "mode": "sparse",
+      "service": "Payments service",
+      "advisory": "VULN-DEMO-002",
+      "complete": false,
+      "status": "abstain",
+      "words": 20,
+      "edges": 4,
+      "expanded": 2
+    },
+    {
+      "mode": "sparse",
+      "service": "Reports service",
+      "advisory": "VULN-DEMO-001",
+      "complete": false,
+      "status": "abstain",
+      "words": 20,
+      "edges": 4,
+      "expanded": 3
+    },
+    {
+      "mode": "sparse",
+      "service": "Reports service",
+      "advisory": "VULN-DEMO-003",
+      "complete": true,
+      "status": "path_found",
+      "words": 20,
+      "edges": 4,
+      "expanded": 3
+    },
+    {
+      "mode": "sparse",
+      "service": "Search service",
+      "advisory": "VULN-DEMO-001",
+      "complete": false,
+      "status": "abstain",
+      "words": 20,
+      "edges": 4,
+      "expanded": 2
+    },
+    {
+      "mode": "sparse",
+      "service": "Jobs service",
+      "advisory": "VULN-DEMO-002",
+      "complete": true,
+      "status": "path_found",
+      "words": 20,
+      "edges": 4,
+      "expanded": 3
+    },
+    {
+      "mode": "graph",
+      "service": "Portal service",
+      "advisory": "VULN-DEMO-001",
+      "complete": true,
+      "status": "path_found",
+      "words": 28,
+      "edges": 6,
+      "expanded": 10
+    },
+    {
+      "mode": "graph",
+      "service": "Portal service",
+      "advisory": "VULN-DEMO-003",
+      "complete": true,
+      "status": "path_found",
+      "words": 15,
+      "edges": 3,
+      "expanded": 10
+    },
+    {
+      "mode": "graph",
+      "service": "Payments service",
+      "advisory": "VULN-DEMO-001",
+      "complete": true,
+      "status": "path_found",
+      "words": 19,
+      "edges": 4,
+      "expanded": 7
+    },
+    {
+      "mode": "graph",
+      "service": "Payments service",
+      "advisory": "VULN-DEMO-002",
+      "complete": true,
+      "status": "path_found",
+      "words": 15,
+      "edges": 3,
+      "expanded": 7
+    },
+    {
+      "mode": "graph",
+      "service": "Reports service",
+      "advisory": "VULN-DEMO-001",
+      "complete": true,
+      "status": "path_found",
+      "words": 19,
+      "edges": 4,
+      "expanded": 6
+    },
+    {
+      "mode": "graph",
+      "service": "Reports service",
+      "advisory": "VULN-DEMO-003",
+      "complete": true,
+      "status": "path_found",
+      "words": 15,
+      "edges": 3,
+      "expanded": 6
+    },
+    {
+      "mode": "graph",
+      "service": "Search service",
+      "advisory": "VULN-DEMO-001",
+      "complete": true,
+      "status": "path_found",
+      "words": 19,
+      "edges": 4,
+      "expanded": 5
+    },
+    {
+      "mode": "graph",
+      "service": "Jobs service",
+      "advisory": "VULN-DEMO-002",
+      "complete": true,
+      "status": "path_found",
+      "words": 15,
+      "edges": 3,
+      "expanded": 3
+    }
+  ]
+}

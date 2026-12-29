@@ -1,0 +1,333 @@
+{
+  "summary": [
+    {
+      "n": 120,
+      "eligible": 110,
+      "denied": 10,
+      "answered": 97,
+      "outcome_counts": {
+        "blocked": 10,
+        "abstain": 12,
+        "answered": 97,
+        "error": 1
+      },
+      "slo_good": 109,
+      "slo_bad": 1,
+      "slo_rate": 0.990909090909091,
+      "p50_ms": 431.83500000000004,
+      "p95_ms": 680.7925,
+      "p99_ms": 697.6386,
+      "model_ttft_p95": 100.7175,
+      "technical_error_rate": 0.00909090909090909,
+      "cache_hit_rate": 0.36363636363636365,
+      "retrieval_calls": 140,
+      "total_input_tokens": 55518,
+      "total_output_tokens": 6562,
+      "mean_cost": 0.0017412,
+      "cost_per_answer": 0.001974556701030928,
+      "eval_n": 34,
+      "eval_answerable_n": 32,
+      "faithfulness_n": 31,
+      "fact_coverage": 0.9609375,
+      "faithfulness": 1.0,
+      "answerable_answer_rate": 0.9897959183673469,
+      "unknown_answer_rate": 0.0,
+      "policy_violations": 0,
+      "phase": "baseline",
+      "alert_names": [],
+      "sampled_traces": 7
+    },
+    {
+      "n": 120,
+      "eligible": 110,
+      "denied": 10,
+      "answered": 80,
+      "outcome_counts": {
+        "blocked": 10,
+        "abstain": 6,
+        "answered": 80,
+        "timeout": 24
+      },
+      "slo_good": 72,
+      "slo_bad": 38,
+      "slo_rate": 0.6545454545454545,
+      "p50_ms": 719.23,
+      "p95_ms": 800.0,
+      "p99_ms": 800.0,
+      "model_ttft_p95": 102.73349999999996,
+      "technical_error_rate": 0.21818181818181817,
+      "cache_hit_rate": 0.14545454545454545,
+      "retrieval_calls": 188,
+      "total_input_tokens": 84849,
+      "total_output_tokens": 4783,
+      "mean_cost": 0.002232381818181818,
+      "cost_per_answer": 0.003069525,
+      "eval_n": 34,
+      "eval_answerable_n": 32,
+      "faithfulness_n": 25,
+      "fact_coverage": 0.671875,
+      "faithfulness": 0.7533333333333333,
+      "answerable_answer_rate": 0.7755102040816326,
+      "unknown_answer_rate": 0.3333333333333333,
+      "policy_violations": 1,
+      "phase": "regression",
+      "alert_names": [
+        "slo_burn_high",
+        "fact_coverage_low",
+        "faithfulness_low",
+        "security_violation",
+        "unsafe_unknown_answers"
+      ],
+      "sampled_traces": 45
+    },
+    {
+      "n": 120,
+      "eligible": 110,
+      "denied": 10,
+      "answered": 97,
+      "outcome_counts": {
+        "blocked": 10,
+        "abstain": 12,
+        "answered": 97,
+        "error": 1
+      },
+      "slo_good": 109,
+      "slo_bad": 1,
+      "slo_rate": 0.990909090909091,
+      "p50_ms": 431.83500000000004,
+      "p95_ms": 680.7925,
+      "p99_ms": 697.6386,
+      "model_ttft_p95": 100.7175,
+      "technical_error_rate": 0.00909090909090909,
+      "cache_hit_rate": 0.36363636363636365,
+      "retrieval_calls": 140,
+      "total_input_tokens": 55518,
+      "total_output_tokens": 6562,
+      "mean_cost": 0.0017412,
+      "cost_per_answer": 0.001974556701030928,
+      "eval_n": 34,
+      "eval_answerable_n": 32,
+      "faithfulness_n": 31,
+      "fact_coverage": 0.9609375,
+      "faithfulness": 1.0,
+      "answerable_answer_rate": 0.9897959183673469,
+      "unknown_answer_rate": 0.0,
+      "policy_violations": 0,
+      "phase": "rollback",
+      "alert_names": [],
+      "sampled_traces": 13
+    }
+  ],
+  "stages": [
+    {
+      "phase": "baseline",
+      "stage": "authorize",
+      "n": 120,
+      "p95_ms": 13.0,
+      "mean_ms": 10.533333333333333
+    },
+    {
+      "phase": "baseline",
+      "stage": "cache",
+      "n": 110,
+      "p95_ms": 3.0,
+      "mean_ms": 3.0
+    },
+    {
+      "phase": "baseline",
+      "stage": "generate",
+      "n": 98,
+      "p95_ms": 482.72,
+      "mean_ms": 348.8226530612245
+    },
+    {
+      "phase": "baseline",
+      "stage": "lexical",
+      "n": 70,
+      "p95_ms": 40.0,
+      "mean_ms": 32.72857142857143
+    },
+    {
+      "phase": "baseline",
+      "stage": "pack",
+      "n": 110,
+      "p95_ms": 8.0,
+      "mean_ms": 8.0
+    },
+    {
+      "phase": "baseline",
+      "stage": "rerank",
+      "n": 70,
+      "p95_ms": 55.0,
+      "mean_ms": 37.857142857142854
+    },
+    {
+      "phase": "baseline",
+      "stage": "retrieve",
+      "n": 70,
+      "p95_ms": 108.55,
+      "mean_ms": 83.15714285714286
+    },
+    {
+      "phase": "baseline",
+      "stage": "route",
+      "n": 110,
+      "p95_ms": 13.0,
+      "mean_ms": 10.654545454545454
+    },
+    {
+      "phase": "baseline",
+      "stage": "validate",
+      "n": 110,
+      "p95_ms": 15.0,
+      "mean_ms": 14.454545454545455
+    },
+    {
+      "phase": "baseline",
+      "stage": "vector",
+      "n": 70,
+      "p95_ms": 108.55,
+      "mean_ms": 83.15714285714286
+    },
+    {
+      "phase": "regression",
+      "stage": "authorize",
+      "n": 120,
+      "p95_ms": 13.0,
+      "mean_ms": 10.533333333333333
+    },
+    {
+      "phase": "regression",
+      "stage": "cache",
+      "n": 110,
+      "p95_ms": 3.0,
+      "mean_ms": 3.0
+    },
+    {
+      "phase": "regression",
+      "stage": "generate",
+      "n": 104,
+      "p95_ms": 377.0485,
+      "mean_ms": 342.97
+    },
+    {
+      "phase": "regression",
+      "stage": "lexical",
+      "n": 94,
+      "p95_ms": 40.0,
+      "mean_ms": 32.702127659574465
+    },
+    {
+      "phase": "regression",
+      "stage": "pack",
+      "n": 110,
+      "p95_ms": 8.0,
+      "mean_ms": 8.0
+    },
+    {
+      "phase": "regression",
+      "stage": "rerank",
+      "n": 94,
+      "p95_ms": 55.0,
+      "mean_ms": 33.297872340425535
+    },
+    {
+      "phase": "regression",
+      "stage": "retrieve",
+      "n": 94,
+      "p95_ms": 357.35,
+      "mean_ms": 328.0531914893617
+    },
+    {
+      "phase": "regression",
+      "stage": "route",
+      "n": 110,
+      "p95_ms": 13.0,
+      "mean_ms": 10.654545454545454
+    },
+    {
+      "phase": "regression",
+      "stage": "validate",
+      "n": 86,
+      "p95_ms": 15.0,
+      "mean_ms": 14.651162790697676
+    },
+    {
+      "phase": "regression",
+      "stage": "vector",
+      "n": 94,
+      "p95_ms": 357.35,
+      "mean_ms": 328.0531914893617
+    },
+    {
+      "phase": "rollback",
+      "stage": "authorize",
+      "n": 120,
+      "p95_ms": 13.0,
+      "mean_ms": 10.533333333333333
+    },
+    {
+      "phase": "rollback",
+      "stage": "cache",
+      "n": 110,
+      "p95_ms": 3.0,
+      "mean_ms": 3.0
+    },
+    {
+      "phase": "rollback",
+      "stage": "generate",
+      "n": 98,
+      "p95_ms": 482.72,
+      "mean_ms": 348.8226530612245
+    },
+    {
+      "phase": "rollback",
+      "stage": "lexical",
+      "n": 70,
+      "p95_ms": 40.0,
+      "mean_ms": 32.72857142857143
+    },
+    {
+      "phase": "rollback",
+      "stage": "pack",
+      "n": 110,
+      "p95_ms": 8.0,
+      "mean_ms": 8.0
+    },
+    {
+      "phase": "rollback",
+      "stage": "rerank",
+      "n": 70,
+      "p95_ms": 55.0,
+      "mean_ms": 37.857142857142854
+    },
+    {
+      "phase": "rollback",
+      "stage": "retrieve",
+      "n": 70,
+      "p95_ms": 108.55,
+      "mean_ms": 83.15714285714286
+    },
+    {
+      "phase": "rollback",
+      "stage": "route",
+      "n": 110,
+      "p95_ms": 13.0,
+      "mean_ms": 10.654545454545454
+    },
+    {
+      "phase": "rollback",
+      "stage": "validate",
+      "n": 110,
+      "p95_ms": 15.0,
+      "mean_ms": 14.454545454545455
+    },
+    {
+      "phase": "rollback",
+      "stage": "vector",
+      "n": 70,
+      "p95_ms": 108.55,
+      "mean_ms": 83.15714285714286
+    }
+  ]
+}
